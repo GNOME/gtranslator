@@ -62,6 +62,18 @@
 
 typedef struct
 {
+  GtrTab *tab;
+  int     plural_form;
+} GrabFocusData;
+
+static void
+user_data_free (GrabFocusData *data)
+{
+  g_free (data);
+}
+
+typedef struct
+{
   GSettings *ui_settings;
   GSettings *files_settings;
   GSettings *editor_settings;
@@ -265,11 +277,14 @@ show_hide_revealer (GtkGesture    *gesture,
 }
 
 static void
-msg_grab_focus (GtrTab *tab)
+msg_grab_focus (gpointer user_data)
 {
+  GrabFocusData *data = user_data;
   GtrTabPrivate *priv;
-  priv = gtr_tab_get_instance_private (tab);
-  gtk_widget_grab_focus (priv->trans_msgstr[0]);
+  priv = gtr_tab_get_instance_private (data->tab);
+  gtk_widget_grab_focus (priv->trans_msgstr[data->plural_form]);
+
+  user_data_free (data);
 }
 
 static void
@@ -1235,14 +1250,20 @@ gtr_tab_message_go_to (GtrTab    *tab,
 
   if (!searching)
     {
+      GrabFocusData *data;
+
       gtr_message_table_select (GTR_MESSAGE_TABLE (priv->message_table), to_go);
 
       g_signal_emit (G_OBJECT (tab), signals[SHOWED_MESSAGE], 0, to_go);
 
+      data = g_new0 (GrabFocusData, 1);
+      data->tab = tab;
+      data->plural_form = page_to;
+
       // Grabbing the focus in the GtrView to edit the message
       // This is done in the idle add to avoid the focus grab from the
       // message-table
-      g_idle_add_once ((GSourceOnceFunc)msg_grab_focus, tab);
+      g_idle_add_once ((GSourceOnceFunc)msg_grab_focus, data);
     }
 }
 
