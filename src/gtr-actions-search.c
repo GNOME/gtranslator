@@ -145,27 +145,27 @@ run_search (GtrView *view, int offset)
 static gboolean
 _msg_equal_func (GtrMsg  *msg,
                  GRegex  *regex,
-                 gboolean original_text,
-                 gboolean translated_text)
+                 gboolean check_msgid,
+                 gboolean check_msgstr)
 {
   const char *original = NULL;
   const char *translated = NULL;
   const char *msgid_plural = NULL;
 
   original = gtr_msg_get_msgid (msg);
-  if (original_text && g_regex_match (regex, original, 0, NULL))
+  if (check_msgid && g_regex_match (regex, original, 0, NULL))
     return TRUE;
 
   msgid_plural = gtr_msg_get_msgid_plural (msg);
-  if (original_text && msgid_plural && g_regex_match (regex, msgid_plural, 0, NULL))
+  if (check_msgid && msgid_plural && g_regex_match (regex, msgid_plural, 0, NULL))
     return TRUE;
 
   translated = gtr_msg_get_msgstr (msg);
-  if (translated_text && g_regex_match (regex, translated, 0, NULL))
+  if (check_msgstr && g_regex_match (regex, translated, 0, NULL))
     return TRUE;
 
   // Check if there is a msgid_plural to translate in the first place.
-  if (translated_text && msgid_plural)
+  if (check_msgstr && msgid_plural)
     {
       // TODO Use the actual number of plural forms.
       int n_plural_forms = 5;
