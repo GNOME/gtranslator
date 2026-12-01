@@ -74,7 +74,7 @@ show_info_bar (GtrTab * tab)
   if (secondary_text)
     toast = adw_toast_new_format ("%s: %s", primary_text, secondary_text);
   else
-    toast = adw_toast_new_format ("%s", primary_text);
+    toast = adw_toast_new (primary_text);
 
   adw_toast_set_timeout (toast, 0);
   // Increase reference for tab, to avoid segfault on dismissed if tab
