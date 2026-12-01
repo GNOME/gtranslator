@@ -1461,6 +1461,7 @@ gtr_tab_copy_original (GtrTab * tab)
   g_autofree char *text = NULL;
   GtkTextIter start, end;
   GtrTabPrivate *priv;
+  AdwToast *toast;
 
   g_return_if_fail (GTR_IS_TAB (tab));
 
@@ -1474,8 +1475,9 @@ gtr_tab_copy_original (GtrTab * tab)
   clipboard = gtk_widget_get_clipboard (GTK_WIDGET (tab));
   gdk_clipboard_set_text (clipboard, text);
 
-  gtr_window_add_toast_msg (GTR_WINDOW (priv->window),
-                            _("Copied original to clipboard"));
+  toast = adw_toast_new (_("Copied original to clipboard"));
+  adw_toast_set_timeout (toast, 1);
+  gtr_window_add_toast (GTR_WINDOW (priv->window), toast);
 }
 
 /**
