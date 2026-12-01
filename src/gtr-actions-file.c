@@ -93,8 +93,7 @@ show_update_error (GtrWindow *window, const char *message)
 {
   AdwDialog *alert_dialog
       = adw_alert_dialog_new (_("Could not update from template"), NULL);
-  adw_alert_dialog_format_body (ADW_ALERT_DIALOG (alert_dialog), "%s",
-                                message);
+  adw_alert_dialog_set_body (ADW_ALERT_DIALOG (alert_dialog), message);
   adw_alert_dialog_add_response (ADW_ALERT_DIALOG (alert_dialog), "ok",
                                  _("OK"));
   adw_alert_dialog_set_default_response (ADW_ALERT_DIALOG (alert_dialog),
