@@ -567,7 +567,7 @@ gtr_context_add_path (GtrContextPanel *panel,
   if (line > 0)
     text = g_strdup_printf ("%s:%ld", filename, line);
   else
-    text = g_strdup_printf ("%s", filename);
+    text = g_strdup (filename);
 
   // TODO: make file path clickable it should open the dialog GtrViewer with
   // the source if it's found in the local filesystem or try to open the gnome
