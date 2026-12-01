@@ -768,8 +768,7 @@ void
 gtr_window_add_toast_msg (GtrWindow *window,
                           const char *message)
 {
-  AdwToast *toast = adw_toast_new_format ("%s", message);
-  adw_toast_set_timeout (toast, 5);
+  AdwToast *toast = adw_toast_new (message);
   gtr_window_add_toast (window, toast);
 }
 
