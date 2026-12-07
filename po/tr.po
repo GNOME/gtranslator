@@ -14,21 +14,22 @@
 # Özgür Baskın <queeup@zoho.com>, 2021.
 # Sabri Ünal <libreajans@gmail.com>, 2019, 2020, 2022, 2023.
 # Emin Tufan Çetin <etcetin@gmail.com>, 2018-2023.
+# Mehmet Samet Duman <yongdohyun@projecttick.org>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gtranslator master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtranslator/issues\n"
-"POT-Creation-Date: 2024-09-27 05:23+0000\n"
-"PO-Revision-Date: 2024-10-27 07:46+0300\n"
-"Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
+"POT-Creation-Date: 2024-12-01 21:15+0000\n"
+"PO-Revision-Date: 2026-12-02 22:43+0300\n"
+"Last-Translator: Mehmet Samet Duman <yongdohyun@projecttick.org>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-DL-Team: tr\n"
 "X-DL-Module: gtranslator\n"
 "X-DL-Branch: master\n"
@@ -36,13 +37,13 @@ msgstr ""
 "X-DL-State: None\n"
 
 #: data/org.gnome.Gtranslator.appdata.xml.in.in:7
-#: data/org.gnome.Gtranslator.desktop.in.in:3 src/gtr-actions-app.c:89
-#: src/gtr-application.c:508 src/gtr-window.c:205 src/gtr-window.c:432
+#: data/org.gnome.Gtranslator.desktop.in.in:2 src/gtr-actions-app.c:89
+#: src/gtr-application.c:517 src/gtr-window.c:204 src/gtr-window.c:433
 msgid "Translation Editor"
 msgstr "Çeviri Düzenleyici"
 
 #: data/org.gnome.Gtranslator.appdata.xml.in.in:8
-#: data/org.gnome.Gtranslator.desktop.in.in:5
+#: data/org.gnome.Gtranslator.desktop.in.in:4
 msgid "Translate and localize applications and libraries"
 msgstr "Uygulamaları ve kütüphaneleri çevir ve yerelleştir"
 
@@ -71,15 +72,21 @@ msgstr ""
 "kaynak kod görüntüleyicisi gibi ilgi çekici birçok eklenti içeren eklenti "
 "sistemi de bulunuyor."
 
-#: data/org.gnome.Gtranslator.desktop.in.in:4
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Gtranslator.appdata.xml.in.in:269
+#: data/org.gnome.Gtranslator.appdata.xml.in.in:271
+msgid "Daniel García Moreno"
+msgstr "Daniel García Moreno"
+
+#: data/org.gnome.Gtranslator.desktop.in.in:3
 msgid "PO File Editor"
 msgstr "PO Dosyası Düzenleyici"
 
-#: data/org.gnome.Gtranslator.desktop.in.in:14
+#: data/org.gnome.Gtranslator.desktop.in.in:13
 msgid "Gtranslator;Translation;Editor;Gettext;Write;"
 msgstr "Gtranslator;Çeviri;Tercüme;Düzenleyici;Gettext;Yazmak;Yazım;"
 
-#: data/org.gnome.Gtranslator.desktop.in.in:19 src/gtr-dl-teams.ui:7
+#: data/org.gnome.Gtranslator.desktop.in.in:18 src/gtr-dl-teams.ui:7
 #: src/gtr-projects.ui:7 src/gtr-tab.ui:329
 msgid "New Window"
 msgstr "Yeni Pencere"
@@ -188,18 +195,26 @@ msgstr ""
 "İleti listesinde kullanılacak sıralama düzeni. Olası değerler: “status”, "
 "“id”, “original-text” ve “translated-text”."
 
+#: data/org.gnome.Gtranslator.gschema.xml.in:115
+msgid "Window maximized"
+msgstr "Pencere büyütüldü"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:116
+msgid "Window maximized state"
+msgstr "Pencerenin büyütülme durumu"
+
 #: src/codeview/gtr-viewer.c:100
 msgid "Source Viewer"
 msgstr "Kaynak Gösterici"
 
 #: src/codeview/gtr-viewer.c:185 src/gtr-actions-file.c:279
-#: src/gtr-actions-file.c:299 src/gtr-actions-file.c:341
-#: src/gtr-actions-file.c:368 src/gtr-actions-file.c:542
-#: src/gtr-actions-file.c:585 src/gtr-actions-file.c:753 src/gtr-dl-teams.c:157
-#: src/gtr-dl-teams.c:250 src/gtr-dl-teams.c:336 src/gtr-dl-teams.c:443
-#: src/gtr-dl-teams.c:568 src/gtr-dl-teams.c:580 src/gtr-dl-teams.c:593
-#: src/gtr-dl-teams.c:625 src/gtr-dl-teams.c:694 src/gtr-profile-dialog.ui:20
-#: src/gtr-tab.c:348 src/gtr-window.c:159 src/gtr-window.c:332
+#: src/gtr-actions-file.c:298 src/gtr-actions-file.c:336
+#: src/gtr-actions-file.c:363 src/gtr-actions-file.c:537
+#: src/gtr-actions-file.c:580 src/gtr-actions-file.c:748 src/gtr-dl-teams.c:157
+#: src/gtr-dl-teams.c:218 src/gtr-dl-teams.c:334 src/gtr-dl-teams.c:418
+#: src/gtr-dl-teams.c:543 src/gtr-dl-teams.c:554 src/gtr-dl-teams.c:565
+#: src/gtr-dl-teams.c:596 src/gtr-dl-teams.c:663 src/gtr-profile-dialog.ui:20
+#: src/gtr-tab.c:348 src/gtr-window.c:158 src/gtr-window.c:331
 msgid "OK"
 msgstr "Tamam"
 
@@ -258,15 +273,15 @@ msgstr "Çevrilecek dosyayı aç"
 msgid "Could not save file"
 msgstr "Dosya kaydedilemedi"
 
-#: src/gtr-actions-file.c:339
+#: src/gtr-actions-file.c:334
 msgid "This file has already been uploaded"
 msgstr "Dosya zaten karşıya yüklenmiş"
 
-#: src/gtr-actions-file.c:355
+#: src/gtr-actions-file.c:350
 msgid "Couldn't upload the file"
 msgstr "Dosya yüklenemedi"
 
-#: src/gtr-actions-file.c:358
+#: src/gtr-actions-file.c:353
 #, c-format
 msgid ""
 "%s\n"
@@ -279,15 +294,15 @@ msgstr ""
 "yapılandırmamış olabilirsiniz ya da bu modüle dosyayı yükleme izniniz "
 "olmayabilir."
 
-#: src/gtr-actions-file.c:367
+#: src/gtr-actions-file.c:362
 msgid "The file has been uploaded!"
 msgstr "Dosya karşıya yüklendi!"
 
-#: src/gtr-actions-file.c:508
+#: src/gtr-actions-file.c:503
 msgid "Save file as…"
 msgstr "Dosyayı farklı kaydet…"
 
-#: src/gtr-application.c:302
+#: src/gtr-application.c:306
 msgid "Fixed plurals"
 msgstr "Çoğulları düzelt"
 
@@ -344,39 +359,39 @@ msgstr "Ayıklanan yorumlar"
 msgid "Paths"
 msgstr "Yollar"
 
-#: src/gtr-dl-teams.c:249
+#: src/gtr-dl-teams.c:217
 msgid "Error loading module info"
 msgstr "Modül bilgisi yüklenirken hata"
 
-#: src/gtr-dl-teams.c:442
+#: src/gtr-dl-teams.c:417
 msgid "Error loading file info"
 msgstr "Dosya bilgisi yüklenirken hata"
 
-#: src/gtr-dl-teams.c:473
+#: src/gtr-dl-teams.c:446
 msgid "No module state found."
 msgstr "Modül durumu bulunamadı."
 
-#: src/gtr-dl-teams.c:567
+#: src/gtr-dl-teams.c:542
 msgid "Error loading file"
 msgstr "Dosya yüklenirken hata"
 
-#: src/gtr-dl-teams.c:578 src/gtr-dl-teams.c:624
+#: src/gtr-dl-teams.c:552 src/gtr-dl-teams.c:595
 msgid "Error creating tmp file"
 msgstr "tmp dosyası oluşturulurken hata"
 
-#: src/gtr-dl-teams.c:592
+#: src/gtr-dl-teams.c:564
 msgid "Error writing stream"
 msgstr "Akım yazılırken hata"
 
-#: src/gtr-dl-teams.c:636
+#: src/gtr-dl-teams.c:608
 msgid "The file has been saved in your Downloads folder"
 msgstr "Dosya İndirilenler klasörünüze kaydedildi"
 
-#: src/gtr-dl-teams.c:693
+#: src/gtr-dl-teams.c:662
 msgid "Could not reserve module"
 msgstr "Modül üzerinize alınamadı"
 
-#: src/gtr-dl-teams.c:698
+#: src/gtr-dl-teams.c:667
 #, c-format
 msgid ""
 "%s\n"
@@ -387,7 +402,7 @@ msgstr ""
 "Profilinizde l10n.gnome.org jetonunuzu doğru yapılandırmamış olabilirsiniz "
 "ya da bu modülü üzerinize almaya izniniz olmayabilir."
 
-#: src/gtr-dl-teams.c:710
+#: src/gtr-dl-teams.c:679
 msgid "The file has been successfully reserved"
 msgstr "Dosya üzerinize alındı"
 
@@ -464,7 +479,7 @@ msgstr "Gettext çeviri şablonu"
 msgid "All files"
 msgstr "Tüm dosyalar"
 
-#: src/gtr-greeter.ui:5 src/gtr-greeter.ui:45
+#: src/gtr-greeter.ui:5 src/gtr-greeter.ui:37
 msgid "Welcome to Translation Editor"
 msgstr "Çeviri Düzenleyiciʼye Hoş Geldiniz"
 
@@ -476,7 +491,7 @@ msgstr "Sonraki"
 msgid "Welcome"
 msgstr "Hoş Geldiniz"
 
-#: src/gtr-greeter.ui:47
+#: src/gtr-greeter.ui:39
 msgid ""
 "Before start to use the application, a profile should be created, but don't "
 "worry, the app will guide you to do it in a minute."
@@ -484,59 +499,59 @@ msgstr ""
 "Uygulamayı kullanmaya başlamadan önce bir profil oluşturmalısınız ama merak "
 "etmeyin, uygulama bir dakika içinde bunu yapmanız için size yol gösterecek."
 
-#: src/gtr-greeter.ui:63
+#: src/gtr-greeter.ui:51
 msgid "Create Profile"
 msgstr "Profil Oluştur"
 
-#: src/gtr-greeter.ui:75
+#: src/gtr-greeter.ui:57
 msgid "Profile"
 msgstr "Profil"
 
-#: src/gtr-greeter.ui:78 src/gtr-greeter.ui:139 src/gtr-profile-dialog.ui:50
+#: src/gtr-greeter.ui:60 src/gtr-greeter.ui:114 src/gtr-profile-dialog.ui:50
 msgid "Profile name"
 msgstr "Profil adı"
 
-#: src/gtr-greeter.ui:79 src/gtr-profile-dialog.ui:51
+#: src/gtr-greeter.ui:61 src/gtr-profile-dialog.ui:51
 msgid "default"
 msgstr "öntanımlı"
 
-#: src/gtr-greeter.ui:85 src/gtr-greeter.ui:144
+#: src/gtr-greeter.ui:67 src/gtr-greeter.ui:119
 msgid "Translator name"
 msgstr "Çevirmen adı"
 
-#: src/gtr-greeter.ui:91 src/gtr-greeter.ui:149
+#: src/gtr-greeter.ui:73 src/gtr-greeter.ui:124
 msgid "Translator email"
 msgstr "Çevirmen e-postası"
 
-#: src/gtr-greeter.ui:97
+#: src/gtr-greeter.ui:79
 msgid "Translation team email"
 msgstr "Çeviri takımı e-postası"
 
-#: src/gtr-greeter.ui:120 src/gtr-greeter.ui:131
+#: src/gtr-greeter.ui:100 src/gtr-greeter.ui:106
 msgid "Confirmation"
 msgstr "Onayla"
 
-#: src/gtr-greeter.ui:154
+#: src/gtr-greeter.ui:129
 msgid "Team email"
 msgstr "Takım e-postası"
 
-#: src/gtr-greeter.ui:159
+#: src/gtr-greeter.ui:134
 msgid "Language name"
 msgstr "Dil adı"
 
-#: src/gtr-greeter.ui:164 src/gtr-languages-fetcher.ui:21
+#: src/gtr-greeter.ui:139 src/gtr-languages-fetcher.ui:21
 msgid "Language code"
 msgstr "Dil kodu"
 
-#: src/gtr-greeter.ui:169 src/gtr-languages-fetcher.ui:41
+#: src/gtr-greeter.ui:144 src/gtr-languages-fetcher.ui:41
 msgid "Character set"
 msgstr "Karakter kümesi"
 
-#: src/gtr-greeter.ui:174 src/gtr-languages-fetcher.ui:61
+#: src/gtr-greeter.ui:149 src/gtr-languages-fetcher.ui:61
 msgid "Transfer encoding"
 msgstr "Aktarma kodlaması"
 
-#: src/gtr-greeter.ui:179
+#: src/gtr-greeter.ui:154
 msgid "Plural form"
 msgstr "Çoğul biçimler"
 
@@ -846,8 +861,8 @@ msgstr "Damned Lies Tümleşimi"
 
 #: src/gtr-profile-dialog.ui:85
 msgid ""
-"GNOME Damned Lies integration token, go to your profile in https://l10n."
-"gnome.org/ to get it"
+"GNOME Damned Lies integration token, go to your profile in https://"
+"l10n.gnome.org/ to get it"
 msgstr ""
 "GNOME Damned Lies tümleşim jetonu, almak için https://l10n.gnome.org/ "
 "adresindeki profilinize gidin"
@@ -901,31 +916,31 @@ msgid "Show or hide search options such as case sensitivity"
 msgstr ""
 "Büyük küçük harf duyarlılığı gibi arama seçeneklerini göster veya gizle"
 
-#: src/gtr-search-bar.ui:91 src/gtr-search-bar.ui:100
+#: src/gtr-search-bar.ui:90 src/gtr-search-bar.ui:96
 msgid "Replace"
 msgstr "Değiştir"
 
-#: src/gtr-search-bar.ui:109
+#: src/gtr-search-bar.ui:102
 msgid "Replace All"
 msgstr "Tümünü Değiştir"
 
-#: src/gtr-search-bar.ui:129
+#: src/gtr-search-bar.ui:119
 msgid "Case sensitive"
 msgstr "Büyük küçük harf duyarlı"
 
-#: src/gtr-search-bar.ui:139
+#: src/gtr-search-bar.ui:129
 msgid "Match whole word only"
 msgstr "Yalnızca tüm sözcüğü eşleştir"
 
-#: src/gtr-search-bar.ui:149
+#: src/gtr-search-bar.ui:139
 msgid "Wrap around"
 msgstr "Başa sar"
 
-#: src/gtr-search-bar.ui:159
+#: src/gtr-search-bar.ui:149
 msgid "Original text"
 msgstr "Özgün metin"
 
-#: src/gtr-search-bar.ui:169
+#: src/gtr-search-bar.ui:159
 msgid "Translated text"
 msgstr "Çevrilmiş metin"
 
@@ -933,40 +948,40 @@ msgstr "Çevrilmiş metin"
 msgid "There is an error in the message"
 msgstr "İletide hata var"
 
-#: src/gtr-tab.c:563 src/gtr-tab.c:696
+#: src/gtr-tab.c:563 src/gtr-tab.c:706
 msgid "fuzzy"
 msgstr "bulanık"
 
-#: src/gtr-tab.c:726
+#: src/gtr-tab.c:736
 #, c-format
 msgid "Plural %d"
 msgstr "Çoğul %d"
 
 #. Translators: Path to the document opened
-#: src/gtr-tab.c:1319
+#: src/gtr-tab.c:1329
 msgid "Path:"
 msgstr "Yol:"
 
-#: src/gtr-tab.c:1568
+#: src/gtr-tab.c:1578
 msgid "Copied to clipboard"
 msgstr "Panoya kopyalandı"
 
-#: src/gtr-tab.c:2007
+#: src/gtr-tab.c:2017
 #, c-format
 msgid "Translated: %0.2f%%"
 msgstr "Çevrilen: %%%0.2f"
 
-#: src/gtr-tab.c:2008
+#: src/gtr-tab.c:2018
 #, c-format
 msgid "Translated: %d"
 msgstr "Çevrilen: %d"
 
-#: src/gtr-tab.c:2009
+#: src/gtr-tab.c:2019
 #, c-format
 msgid "Untranslated: %d"
 msgstr "Çevrilmemiş: %d"
 
-#: src/gtr-tab.c:2010
+#: src/gtr-tab.c:2020
 #, c-format
 msgid "Fuzzy: %d"
 msgstr "Bulanık: %d"
@@ -1053,22 +1068,22 @@ msgid "comment:"
 msgstr "açıklama:"
 
 #. Translators: this is the title of the window with a modified document
-#: src/gtr-window.c:188
+#: src/gtr-window.c:187
 #, c-format
 msgid "*%s — Translation Editor"
 msgstr "*%s — Çeviri Düzenleyici"
 
 #. Translators: this is the title of the window with a document opened
-#: src/gtr-window.c:195
+#: src/gtr-window.c:194
 #, c-format
 msgid "%s — Translation Editor"
 msgstr "%s — Çeviri Düzenleyici"
 
-#: src/gtr-window.c:331
+#: src/gtr-window.c:330
 msgid "Could not Save"
 msgstr "Kaydedilemedi"
 
-#: src/gtr-window.c:343
+#: src/gtr-window.c:342
 msgid "File saved"
 msgstr "Dosya kaydedildi"
 
@@ -1244,19 +1259,19 @@ msgstr "PO dizini seç"
 msgid "Translation Editor Memory Manager"
 msgstr "Çeviri Düzenleyici Bellek Yöneticisi"
 
-#: src/translation-memory/gtr-translation-memory-dialog.ui:41
+#: src/translation-memory/gtr-translation-memory-dialog.ui:43
 msgid "Database"
 msgstr "Veri tabanı"
 
-#: src/translation-memory/gtr-translation-memory-dialog.ui:46
+#: src/translation-memory/gtr-translation-memory-dialog.ui:48
 msgid "Select the directory which contains PO files"
 msgstr "PO dosyalarını içeren dizini seç"
 
-#: src/translation-memory/gtr-translation-memory-dialog.ui:58
+#: src/translation-memory/gtr-translation-memory-dialog.ui:60
 msgid "Use only files with this name"
 msgstr "Yalnızca bu adı taşıyan dosyaları kullan"
 
-#: src/translation-memory/gtr-translation-memory-dialog.ui:77
+#: src/translation-memory/gtr-translation-memory-dialog.ui:79
 msgid "Add to Database"
 msgstr "Veri Tabanına Ekle"
 
@@ -1362,9 +1377,6 @@ msgstr ""
 
 #~ msgid "Gtranslator"
 #~ msgstr "Gtranslator"
-
-#~ msgid "Daniel García Moreno"
-#~ msgstr "Daniel García Moreno"
 
 #~ msgid "Undo"
 #~ msgstr "Geri al"
