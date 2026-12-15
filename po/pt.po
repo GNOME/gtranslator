@@ -1,19 +1,19 @@
 # Gtranslator's Portuguese Translation.
-# Copyright © 2002-2025 gtranslator
+# Copyright © 2002-2026 gtranslator
 # This file is distributed under the same license as the gtranslator package.
 # Duarte Loreto <happyguy_pt@hotmail.com>, 2002-2003.
 # António Lima <amrlima@gmail.com>, 2009-2010.
 # Tiago S. <almosthumane@portugalmail.pt>, 2014.
 # Pedro Albuquerque <palbuquerque73@gmail.com>, 2015.
-# Hugo Carvalho <hugokarvalho@hotmail.com>, 2020-2025.
+# Hugo Carvalho <hugokarvalho@hotmail.com>, 2020-2026.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2020-2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: 2.26\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtranslator/issues\n"
-"POT-Creation-Date: 2025-03-27 11:23+0000\n"
-"PO-Revision-Date: 2025-03-29 15:43+0000\n"
+"POT-Creation-Date: 2026-12-03 15:55+0000\n"
+"PO-Revision-Date: 2026-12-15 16:49+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <https://l10n.gnome.org/languages/pt/>\n"
 "Language: pt\n"
@@ -21,20 +21,180 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.6\n"
 
-#: data/org.gnome.Gtranslator.appdata.xml.in.in:7
-#: data/org.gnome.Gtranslator.desktop.in.in:3 src/gtr-actions-app.c:89
-#: src/gtr-application.c:517 src/gtr-window.c:204 src/gtr-window.c:438
+#: data/org.gnome.Gtranslator.desktop.in.in:2
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:7 src/gtr-application.c:518
+#: src/gtr-window.c:196 src/gtr-window.c:442
 msgid "Translation Editor"
 msgstr "Editor de Traduções"
 
-#: data/org.gnome.Gtranslator.appdata.xml.in.in:8
-#: data/org.gnome.Gtranslator.desktop.in.in:5
-msgid "Translate and localize applications and libraries"
-msgstr "Traduzir e localizar aplicações e bibliotecas"
+#: data/org.gnome.Gtranslator.desktop.in.in:3
+msgid "PO File Editor"
+msgstr "Editor de ficheiros PO"
 
-#: data/org.gnome.Gtranslator.appdata.xml.in.in:10
+#: data/org.gnome.Gtranslator.desktop.in.in:4
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:8
+msgid "Translate apps in your language"
+msgstr "Traduzir aplicações para o seu idioma"
+
+#: data/org.gnome.Gtranslator.desktop.in.in:14
+msgid "Gtranslator;Translation;Editor;Gettext;Write;"
+msgstr "Gtranslator;Tradução;Editor;Gettext;Gravar;"
+
+#: data/org.gnome.Gtranslator.desktop.in.in:19 data/ui/gtr-dl-teams.ui:7
+#: data/ui/gtr-projects.ui:7 data/ui/gtr-tab.ui:340
+msgid "New Window"
+msgstr "Nova janela"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:21
+msgid "Warn if file contains fuzzy translations"
+msgstr "Avisar se o ficheiro contiver traduções aproximadas"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:22
+msgid ""
+"If true, warn the user when saving a PO translation file containing fuzzy "
+"strings."
+msgstr ""
+"Se verdadeiro, avisa o utilizador ao gravar uma tradução dum ficheiro PO "
+"contendo cadeias aproximadas."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:29
+msgid "Whether to remove the obsolete entries upon saving"
+msgstr "Se as entradas obsoletas devem ser removidas ao gravar"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:30
+msgid ""
+"If true, the obsolete entries will be removed from the file after saving"
+msgstr ""
+"Se verdadeiro, as entradas obsoletas serão removidas do ficheiro depois de "
+"gravadas"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:36
+msgid "Auto save files"
+msgstr "Gravar ficheiros automaticamente"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:37
+msgid "If true, automatically save files at specified intervals."
+msgstr ""
+"Se verdadeiro, grava ficheiros automaticamente a intervalos especificados."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:43
+msgid "Auto save interval"
+msgstr "Intervalo de gravação automática"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:44
+msgid "Interval in minutes at which to automatically save files."
+msgstr ""
+"Intervalo em minutos no qual devem ser gravados automaticamente os ficheiros."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:50
+msgid "Create backup before saving"
+msgstr "Criar cópia de segurança antes de gravar"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:51
+msgid "If true, create a backup copy of a file before saving it."
+msgstr ""
+"Se verdadeiro, cria uma cópia de segurança de um ficheiro antes de gravá-lo."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:57
+msgid "Use profile values for header"
+msgstr "Utilizar valores do perfil para o cabeçalho"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:58
+msgid ""
+"If true, overwrite the values in the PO header with those in the active "
+"profile."
+msgstr ""
+"Se verdadeiro, sobrescreve os valores no cabeçalho do PO com os do perfil "
+"ativo."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:65
+msgid "Omit credits in header"
+msgstr "Omitir créditos no cabeçalho"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:66
+msgid ""
+"If true, the 'author <email> year' comment won't be added to the PO header's "
+"copyright."
+msgstr ""
+"Se verdadeiro, o comentário 'autor <e-mail> ano' não será adicionado aos "
+"direitos de autor do cabeçalho do PO."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:75
+msgid "Highlight syntax in edit fields"
+msgstr "Realçar sintaxe nos campos de edição"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:76
+msgid "If true, apply syntax highlighting to strings in edit fields."
+msgstr ""
+"Se verdadeiro, aplica realce de sintaxe às cadeias nos campos de edição."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:82
+msgid "Make whitespace visible"
+msgstr "Tornar visíveis os espaços em branco"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:83
+msgid "If true, display whitespace in strings as representative symbols."
+msgstr ""
+"Se verdadeiro, mostra o espaço em branco nas cadeias como símbolos "
+"representativos."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:89
+msgid "Remove fuzzy status when message is changed"
+msgstr "Remover estado aproximado se a mensagem for alterada"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:90
+msgid "If true, remove fuzzy status from translations when they are changed."
+msgstr ""
+"Se verdadeiro, remove o estado “aproximado” das traduções quando são "
+"alteradas."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:96
+msgid "Check spelling"
+msgstr "Verificar ortografia"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:97
+msgid "If true, check the spelling of translated messages."
+msgstr "Se verdadeiro, verifica a ortografia das mensagens traduzidas."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:108
+msgid "Message list sort order"
+msgstr "Critério de ordenação da lista de mensagens"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:109
+msgid ""
+"Sort order to use in the message list. Possible values are “status”, “id”, "
+"“original-text” and “translated-text”."
+msgstr ""
+"Critério de ordenação a utilizar na lista de mensagens. Valores possíveis "
+"são “status”, “id”, “original-text” e “translated-text”."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:116
+msgid "Show ID column"
+msgstr "Mostrar coluna de  ID"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:117
+msgid "If true, displays a column with the id of the message on the editor."
+msgstr "Se verdadeiro, apresenta uma coluna com o id da mensagem no editor."
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:128
+msgid "Window maximized"
+msgstr "Janela maximizada"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:129
+msgid "Window maximized state"
+msgstr "Estado da janela maximizada"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:136
+msgid "Translation area height"
+msgstr "Altura da área de tradução"
+
+#: data/org.gnome.Gtranslator.gschema.xml.in:137
+msgid "Height of the translation area panel."
+msgstr "Altura do painel da área de tradução."
+
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:10
 msgid ""
 "Gtranslator is an enhanced gettext po file editor for the GNOME desktop "
 "environment. It handles all forms of gettext po files and includes very "
@@ -50,7 +210,7 @@ msgstr ""
 "geral das traduções/mensagens no ficheiro po), navegação fácil e edição das "
 "mensagens e comentários de tradução, onde necessário."
 
-#: data/org.gnome.Gtranslator.appdata.xml.in.in:19
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:19
 msgid ""
 "Gtranslator includes also a plugin system with many interesting plugins like "
 "alternate language, insert tags, integration with subversion and a source "
@@ -60,177 +220,756 @@ msgstr ""
 "inserção de etiquetas, tradução aberta, integração com subversion e um "
 "visualizador de código fonte."
 
-#: data/org.gnome.Gtranslator.desktop.in.in:4
-msgid "PO File Editor"
-msgstr "Editor de ficheiros PO"
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:34
+msgid "Translator's main interface"
+msgstr "Interface principal do tradutor"
 
-#: data/org.gnome.Gtranslator.desktop.in.in:14
-msgid "Gtranslator;Translation;Editor;Gettext;Write;"
-msgstr "Gtranslator;Tradução;Editor;Gettext;Gravar;"
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:341
+#: data/org.gnome.Gtranslator.metainfo.xml.in.in:343
+msgid "Daniel García Moreno"
+msgstr "Daniel García Moreno"
 
-#: data/org.gnome.Gtranslator.desktop.in.in:19 src/gtr-dl-teams.ui:7
-#: src/gtr-projects.ui:7 src/gtr-tab.ui:332
+#: data/ui/gtr-context.ui:25
+msgid "Notes"
+msgstr "Notas"
+
+#: data/ui/gtr-context.ui:29 src/gtr-preferences-dialog.c:271
+msgid "Edit"
+msgstr "Editar"
+
+#: data/ui/gtr-context.ui:59
+msgid "Extracted Comments"
+msgstr "Comentários extraídos"
+
+#: data/ui/gtr-context.ui:85
+msgid "Previous Source Text"
+msgstr "Texto original anterior"
+
+#: data/ui/gtr-context.ui:113
+msgid "Paths"
+msgstr "Caminhos"
+
+#: data/ui/gtr-dl-teams.ui:11 data/ui/gtr-projects.ui:11 data/ui/gtr-tab.ui:344
+msgid "Preferences"
+msgstr "Preferências"
+
+#: data/ui/gtr-dl-teams.ui:17 data/ui/gtr-projects.ui:21 data/ui/gtr-tab.ui:350
+msgid "Keyboard Shortcuts"
+msgstr "Teclas de atalho"
+
+#: data/ui/gtr-dl-teams.ui:21 data/ui/gtr-projects.ui:29 data/ui/gtr-tab.ui:358
+msgid "About Translation Editor"
+msgstr "Acerca do Editor de Traduções"
+
+#: data/ui/gtr-dl-teams.ui:28 data/ui/gtr-dl-teams.ui:49
+msgid "Load from Damned Lies"
+msgstr "Carregar do Damned Lies"
+
+#: data/ui/gtr-dl-teams.ui:41 data/ui/gtr-projects.ui:49 data/ui/gtr-tab.ui:47
+msgid "Main Menu"
+msgstr "Menu Principal"
+
+#: data/ui/gtr-dl-teams.ui:70 data/ui/gtr-languages-fetcher.ui:5
+msgid "Language"
+msgstr "Idioma"
+
+#: data/ui/gtr-dl-teams.ui:75 data/ui/gtr-header-dialog.ui:149
+msgid "Module"
+msgstr "Módulo"
+
+#: data/ui/gtr-dl-teams.ui:80 data/ui/gtr-header-dialog.ui:161
+msgid "Domain"
+msgstr "Domínio"
+
+#: data/ui/gtr-dl-teams.ui:85 data/ui/gtr-header-dialog.ui:155
+msgid "Branch"
+msgstr "Ramo"
+
+#: data/ui/gtr-dl-teams.ui:93
+msgid "Reserve for translation"
+msgstr "Reservar para tradução"
+
+#: data/ui/gtr-dl-teams.ui:101
+msgid "Info"
+msgstr "Informação"
+
+#: data/ui/gtr-dl-teams.ui:104
+msgid "File"
+msgstr "Ficheiro"
+
+#: data/ui/gtr-dl-teams.ui:112
+msgid "Translation State"
+msgstr "Estado da tradução"
+
+#: data/ui/gtr-dl-teams.ui:120
+msgid "Stats"
+msgstr "Estatísticas"
+
+#: data/ui/gtr-dl-teams.ui:133
+msgid "_Load File"
+msgstr "_Carregar ficheiro"
+
+#: data/ui/gtr-greeter.ui:5 data/ui/gtr-greeter.ui:39
+msgid "Welcome to Translation Editor"
+msgstr "Bem-vindo ao Editor de Traduções"
+
+#: data/ui/gtr-greeter.ui:19
+msgid "_Next"
+msgstr "_Seguinte"
+
+#: data/ui/gtr-greeter.ui:35
+msgid "Welcome"
+msgstr "Bem-vindo"
+
+#: data/ui/gtr-greeter.ui:41
+msgid ""
+"Before start to use the application, a profile should be created, but don't "
+"worry, the app will guide you to do it in a minute."
+msgstr ""
+"Antes de começar a usar esta aplicação, um perfil deve ser criado, mas não "
+"se preocupe, a aplicação guia-lo-á a fazê-lo num minuto."
+
+#: data/ui/gtr-greeter.ui:53
+msgid "Create Profile"
+msgstr "Criar Perfil"
+
+# Mostra apenas um campo com: Nome
+#: data/ui/gtr-greeter.ui:59 data/ui/gtr-profile-dialog.ui:49
+msgid "Profile Information"
+msgstr "Informação do Perfil"
+
+#: data/ui/gtr-greeter.ui:62 data/ui/gtr-greeter.ui:129
+#: data/ui/gtr-profile-dialog.ui:54
+msgid "Profile name"
+msgstr "Nome do perfil"
+
+#: data/ui/gtr-greeter.ui:63 data/ui/gtr-profile-dialog.ui:55
+msgid "default"
+msgstr "predefinição"
+
+#: data/ui/gtr-greeter.ui:71 data/ui/gtr-profile-dialog.ui:63
+msgid "Translator Information"
+msgstr "Informações do Tradutor"
+
+#: data/ui/gtr-greeter.ui:74 data/ui/gtr-profile-dialog.ui:68
+msgid "Translator _name"
+msgstr "_Nome do tradutor"
+
+#: data/ui/gtr-greeter.ui:80 data/ui/gtr-profile-dialog.ui:74
+msgid "Translator _email"
+msgstr "Correio _eletrónico do tradutor"
+
+#: data/ui/gtr-greeter.ui:86 data/ui/gtr-profile-dialog.ui:80
+msgid "Translation _team email"
+msgstr "Correio eletrónico da equipa de tradução"
+
+#: data/ui/gtr-greeter.ui:94 data/ui/gtr-profile-dialog.ui:88
+msgid "Damned Lies Integration"
+msgstr "Integração do Damned Lies"
+
+#: data/ui/gtr-greeter.ui:97 data/ui/gtr-profile-dialog.ui:93
+msgid "_Damned Lies auth token"
+msgstr "token auth _Damned Lies"
+
+#: data/ui/gtr-greeter.ui:118 data/ui/gtr-greeter.ui:124
+msgid "Confirmation"
+msgstr "Confirmação"
+
+#: data/ui/gtr-greeter.ui:134
+msgid "Translator name"
+msgstr "Nome do tradutor"
+
+#: data/ui/gtr-greeter.ui:139
+msgid "Translator email"
+msgstr "Correio electrónico do tradutor"
+
+#: data/ui/gtr-greeter.ui:144
+msgid "Team email"
+msgstr "Correio eletrónico da equipa"
+
+#: data/ui/gtr-greeter.ui:149
+msgid "Language name"
+msgstr "Idioma"
+
+#: data/ui/gtr-greeter.ui:154 data/ui/gtr-languages-fetcher.ui:14
+msgid "Language code"
+msgstr "Código de idioma"
+
+#: data/ui/gtr-greeter.ui:159 data/ui/gtr-languages-fetcher.ui:34
+msgid "Character set"
+msgstr "Conjunto de caracteres"
+
+#: data/ui/gtr-greeter.ui:164 data/ui/gtr-languages-fetcher.ui:54
+msgid "Transfer encoding"
+msgstr "Codificação de transferência"
+
+#: data/ui/gtr-greeter.ui:169
+msgid "Plural form"
+msgstr "Formas plurais"
+
+#: data/ui/gtr-header-dialog.ui:10
+msgid "Translator"
+msgstr "Tradutor"
+
+#: data/ui/gtr-header-dialog.ui:14 data/ui/gtr-header-dialog.ui:80
+#: data/ui/gtr-header-dialog.ui:140 data/ui/gtr-preferences-dialog.ui:13
+msgid "General"
+msgstr "Geral"
+
+#: data/ui/gtr-header-dialog.ui:17
+msgid "Use my options to complete the following entries"
+msgstr "Usar as minhas opções para completar as seguintes entradas"
+
+#: data/ui/gtr-header-dialog.ui:22
+msgid "Translator’s _name"
+msgstr "_Nome do tradutor"
+
+#: data/ui/gtr-header-dialog.ui:28
+msgid "Translator’s _email"
+msgstr "Corr_eio eletrónico do tradutor"
+
+#: data/ui/gtr-header-dialog.ui:34
+msgid "_Language"
+msgstr "_Idioma"
+
+#: data/ui/gtr-header-dialog.ui:40
+msgid "Language _code"
+msgstr "_Código de idioma"
+
+#: data/ui/gtr-header-dialog.ui:46
+msgid "Language _Team email"
+msgstr "Correio eletrónico da eq_uipa do idioma"
+
+#: data/ui/gtr-header-dialog.ui:52
+msgid "Char_set"
+msgstr "Conjunto de caratere_s"
+
+#: data/ui/gtr-header-dialog.ui:58
+msgid "Enc_oding"
+msgstr "C_odificação"
+
+#: data/ui/gtr-header-dialog.ui:64
+msgid "_Plural forms"
+msgstr "Formas _plurais"
+
+#: data/ui/gtr-header-dialog.ui:76
+msgid "Project"
+msgstr "Projeto"
+
+#: data/ui/gtr-header-dialog.ui:83
+msgid "Project Id _version"
+msgstr "_Versão ID do projeto"
+
+#: data/ui/gtr-header-dialog.ui:89
+msgid "Pot _file creation date"
+msgstr "Data de criação do _ficheiro POT"
+
+#: data/ui/gtr-header-dialog.ui:95
+msgid "Po file _revision date"
+msgstr "Data _revisão do ficheiro PO"
+
+#: data/ui/gtr-header-dialog.ui:101
+msgid "Report message _bugs to"
+msgstr "Reportar mensagens de e_rro a"
+
+#: data/ui/gtr-header-dialog.ui:109 src/gtr-upload-dialog.c:151
+msgid "Comment"
+msgstr "Comentários"
+
+#: data/ui/gtr-header-dialog.ui:136
+msgid "Damned Lies"
+msgstr "Damned Lies"
+
+#: data/ui/gtr-header-dialog.ui:143
+msgid "Lang"
+msgstr "Idioma"
+
+#: data/ui/gtr-header-dialog.ui:167
+msgid "State"
+msgstr "Estado"
+
+#: data/ui/gtr-header-dialog.ui:173
+msgid "VCS Browser"
+msgstr "Navegador VCS"
+
+#: data/ui/gtr-languages-fetcher.ui:11
+msgid "Edit options manually"
+msgstr "Editar opções manualmente"
+
+#: data/ui/gtr-languages-fetcher.ui:21
+msgid "Choose language code"
+msgstr "Escolhe o código de Idioma"
+
+#: data/ui/gtr-languages-fetcher.ui:74
+msgid "Plural forms"
+msgstr "Formas plurais"
+
+#: data/ui/gtr-languages-fetcher.ui:81
+msgid "Choose plural forms"
+msgstr "Escolhe as formas plurais"
+
+#: data/ui/gtr-message-table.ui:35
+msgid "Original Message"
+msgstr "Mensagem original"
+
+#: data/ui/gtr-message-table.ui:43
+msgid "Translated Message"
+msgstr "Mensagem traduzida"
+
+#: data/ui/gtr-preferences-dialog.ui:9
+msgid "F_iles"
+msgstr "F_icheiros"
+
+#: data/ui/gtr-preferences-dialog.ui:16
+msgid "_Warn if PO file contains fuzzy translations"
+msgstr "_Avisar se o ficheiro PO contiver traduções aproximadas"
+
+#: data/ui/gtr-preferences-dialog.ui:22
+msgid "_Remove obsolete entries on save"
+msgstr "_Remover entradas obsoletas ao gravar"
+
+#: data/ui/gtr-preferences-dialog.ui:30
+msgid "Autosave"
+msgstr "Gravação automática"
+
+#: data/ui/gtr-preferences-dialog.ui:33
+msgid "_Activate auto save"
+msgstr "_Ativar gravação automaticamente"
+
+#: data/ui/gtr-preferences-dialog.ui:34
+msgid "Save the current file automatically"
+msgstr "Gravar automaticamente o ficheiro atual"
+
+#: data/ui/gtr-preferences-dialog.ui:40
+msgid "Autosave _Interval"
+msgstr "_Intervalo de gravação automática"
+
+#: data/ui/gtr-preferences-dialog.ui:41
+msgid "Number of minutes to autosave"
+msgstr "Número de minutos para gravar automaticamente"
+
+#: data/ui/gtr-preferences-dialog.ui:56
+msgid "Create a _backup copy of files before saving"
+msgstr "Criar uma _cópia de segurança dos ficheiros antes de gravar"
+
+#: data/ui/gtr-preferences-dialog.ui:69
+msgid "_Editor"
+msgstr "_Editor"
+
+#: data/ui/gtr-preferences-dialog.ui:73
+msgid "Text Display"
+msgstr "Exibir texto"
+
+#: data/ui/gtr-preferences-dialog.ui:76
+msgid "_Highlight message syntax"
+msgstr "Rea_lçar sintaxe nas mensagens"
+
+#: data/ui/gtr-preferences-dialog.ui:82
+msgid "Make _whitespace visible"
+msgstr "Tornar espaço vazio _visível"
+
+#: data/ui/gtr-preferences-dialog.ui:88
+msgid "_Font"
+msgstr "_Fonte"
+
+#: data/ui/gtr-preferences-dialog.ui:106
+msgid "Contents"
+msgstr "Conteúdo"
+
+#: data/ui/gtr-preferences-dialog.ui:109
+msgid "_Remove fuzzy status if message is changed"
+msgstr "_Remover estado “aproximado” se a mensagem for alterada"
+
+#: data/ui/gtr-preferences-dialog.ui:115
+msgid "Check _spelling"
+msgstr "Verificar _ortografia"
+
+#: data/ui/gtr-preferences-dialog.ui:128
+msgid "_Profiles"
+msgstr "_Perfis"
+
+#: data/ui/gtr-preferences-dialog.ui:132
+msgid "Profiles"
+msgstr "Perfis"
+
+#: data/ui/gtr-preferences-dialog.ui:143
+msgid "_Add Profile"
+msgstr "_Adicionar perfil"
+
+#: data/ui/gtr-profile-dialog.ui:7
+msgid "Translation Editor Profile"
+msgstr "Perfil do Editor de Traduções"
+
+#: data/ui/gtr-profile-dialog.ui:15 data/ui/gtr-upload-dialog.ui:20
+#: src/gtr-close-confirmation-dialog.c:121 src/gtr-context.c:170
+#: src/gtr-preferences-dialog.c:452
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: data/ui/gtr-profile-dialog.ui:22
+msgid "_OK"
+msgstr "Acei_tar"
+
+#: data/ui/gtr-projects.ui:15 data/ui/gtr-tab.ui:323
+msgid "Build Translation Memory"
+msgstr "Construir memória de tradução"
+
+#: data/ui/gtr-projects.ui:25 data/ui/gtr-tab.ui:354
+msgid "Help"
+msgstr "Ajuda"
+
+#: data/ui/gtr-projects.ui:36
+msgid "Select po File"
+msgstr "Selecionar ficheiro PO"
+
+#: data/ui/gtr-projects.ui:57
+msgid "Open Translation File"
+msgstr "Abrir ficheiro de tradução"
+
+#: data/ui/gtr-projects.ui:58
+msgid "Drag and drop .po files here"
+msgstr "Arrastar e largar ficheiros .po para aqui"
+
+#: data/ui/gtr-projects.ui:65
+msgid "_Open…"
+msgstr "A_brir…"
+
+#: data/ui/gtr-projects.ui:76
+msgid "_Load from DL…"
+msgstr "_Carregar do DL…"
+
+#: data/ui/gtr-search-bar.ui:20
+msgid "Search"
+msgstr "Procurar"
+
+#: data/ui/gtr-search-bar.ui:35
+msgid "Previous Result"
+msgstr "Mensagem _anterior"
+
+#: data/ui/gtr-search-bar.ui:41
+msgid "Next Result"
+msgstr "Resultado seguinte"
+
+#: data/ui/gtr-search-bar.ui:58
+msgid "Switch between Search and Search-and-Replace"
+msgstr "Alternar entre “Procurar” e “Procurar e Substituir”"
+
+#: data/ui/gtr-search-bar.ui:64
+msgid "Show or hide search options such as case sensitivity"
+msgstr "Mostrar ou esconder opções de busca como “distinguir capitalização”"
+
+#: data/ui/gtr-search-bar.ui:90
+msgid "Replace"
+msgstr "Substituir"
+
+#: data/ui/gtr-search-bar.ui:96
+msgid "_Replace"
+msgstr "Substitui_R"
+
+#: data/ui/gtr-search-bar.ui:103
+msgid "Replace _All"
+msgstr "Substituir tod_As"
+
+#: data/ui/gtr-search-bar.ui:121
+msgid "Case sensitive"
+msgstr "Distinguir capitalização"
+
+#: data/ui/gtr-search-bar.ui:131
+msgid "Match whole word only"
+msgstr "Comparar apenas palavra inteira"
+
+#: data/ui/gtr-search-bar.ui:141
+msgid "Wrap around"
+msgstr "Ajustar à volta"
+
+#: data/ui/gtr-search-bar.ui:151
+msgid "Original text"
+msgstr "Texto original"
+
+#: data/ui/gtr-search-bar.ui:161
+msgid "Translated text"
+msgstr "Texto traduzido"
+
+#: data/ui/gtr-tab.ui:14
+msgid "Previous message without translation"
+msgstr "Mensagem anterior sem tradução"
+
+#: data/ui/gtr-tab.ui:22
+msgid "Next message without translation"
+msgstr "Mensagem seguinte sem tradução"
+
+#: data/ui/gtr-tab.ui:37
+msgid "Toggle Fuzzy State"
+msgstr "Alternar estado aproximado"
+
+#: data/ui/gtr-tab.ui:54
+msgid "Find"
+msgstr "Procurar"
+
+#: data/ui/gtr-tab.ui:62
+msgid "Upload File"
+msgstr "Enviar ficheiro"
+
+#. <property name="ypad">5</property>
+#: data/ui/gtr-tab.ui:127 data/ui/gtr-tab.ui:308
+msgid "_Original Message"
+msgstr "Mensagem _original"
+
+#: data/ui/gtr-tab.ui:193
+msgid "Translate_d Text"
+msgstr "Texto tra_duzido"
+
+#: data/ui/gtr-tab.ui:272
+msgid "Open a New File"
+msgstr "Abrir um novo ficheiro"
+
+#: data/ui/gtr-tab.ui:276
+msgid "Open from Damned Lies"
+msgstr "Carregar do Damned Lies"
+
+#: data/ui/gtr-tab.ui:282
+msgid "Save"
+msgstr "Gravar"
+
+#: data/ui/gtr-tab.ui:286
+msgid "Save As…"
+msgstr "Gravar como…"
+
+#: data/ui/gtr-tab.ui:290
+msgid "Update from Template…"
+msgstr "Atualizar a partir do modelo…"
+
+#: data/ui/gtr-tab.ui:296
+msgid "So_rt Messages by…"
+msgstr "Ordenar mensagens por…"
+
+#: data/ui/gtr-tab.ui:298
+msgid "_Order of Appearance"
+msgstr "Ordem de apresentação"
+
+#: data/ui/gtr-tab.ui:303
+msgid "_Message Status"
+msgstr "Estado da _mensagem"
+
+#: data/ui/gtr-tab.ui:313
+msgid "_Translated Message"
+msgstr "Mensagem _traduzida"
+
+#: data/ui/gtr-tab.ui:319
+msgid "Show ID Column"
+msgstr "Mostrar Coluna de ID"
+
+#: data/ui/gtr-tab.ui:327 src/gtr-header-dialog.c:381
+msgid "Edit Header"
+msgstr "Editar cabeçalho"
+
+#: data/ui/gtr-tab.ui:331
+msgid "Advanced Tools"
+msgstr "Ferramentas avançadas"
+
+#: data/ui/gtr-tab.ui:333
+msgid "Fix plural messages"
+msgstr "Corrigir mensagens plurais"
+
+#: data/ui/gtr-translation-memory-dialog.ui:7
+msgid "Translation Editor Memory Manager"
+msgstr "Gestor de Memória do Editor de Traduções"
+
+#: data/ui/gtr-translation-memory-dialog.ui:43
+msgid "Database"
+msgstr "Base de dados"
+
+#: data/ui/gtr-translation-memory-dialog.ui:48
+msgid "Select the directory which contains PO files"
+msgstr "Selecione o diretório que contém ficheiros PO"
+
+#: data/ui/gtr-translation-memory-dialog.ui:60
+msgid "Use only files with this name"
+msgstr "Usar apenas ficheiros com este nome"
+
+#: data/ui/gtr-translation-memory-dialog.ui:79
+msgid "_Add to Database"
+msgstr "_Adicionar à Base de Dados"
+
+#: data/ui/gtr-upload-dialog.ui:6
+msgid "Upload to Damned Lies"
+msgstr "Enviar para o Damned Lies"
+
+#: data/ui/gtr-upload-dialog.ui:27
+msgid "_Upload"
+msgstr "Enviar"
+
+#: data/ui/shortcuts-dialog.ui:6
+msgctxt "shortcut window group"
+msgid "General"
+msgstr "Geral"
+
+#: data/ui/shortcuts-dialog.ui:10
+msgctxt "shortcut window"
+msgid "Open file"
+msgstr "Abrir ficheiro"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcut window"
+msgid "Save the current file"
+msgstr "Gravar ficheiro atual"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcut window"
+msgid "Save the current file as"
+msgstr "Gravar ficheiro atual como"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcut window"
+msgid "Download from DL"
+msgstr "Carregar do DL"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcut window"
+msgid "Upload to DL"
+msgstr "Enviar para o DL"
+
+#: data/ui/shortcuts-dialog.ui:40
+msgctxt "shortcut window"
+msgid "Preferences"
+msgstr "Preferências"
+
+#: data/ui/shortcuts-dialog.ui:46
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Teclas de atalho"
+
+#: data/ui/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Ajuda"
+
+#: data/ui/shortcuts-dialog.ui:58
+msgctxt "shortcut window"
 msgid "New Window"
 msgstr "Nova janela"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:22
-msgid "Warn if file contains fuzzy translations"
-msgstr "Avisar se o ficheiro contiver traduções aproximadas"
+#: data/ui/shortcuts-dialog.ui:63
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Fechar janela"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:23
-msgid ""
-"If true, warn the user when saving a PO translation file containing fuzzy "
-"strings."
-msgstr ""
-"Se verdadeiro, avisa o utilizador ao gravar uma tradução dum ficheiro PO "
-"contendo cadeias aproximadas."
+#: data/ui/shortcuts-dialog.ui:70
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Sair"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:30
-msgid "Whether to remove the obsolete entries upon saving"
-msgstr "Se as entradas obsoletas devem ser removidas ao gravar"
+#: data/ui/shortcuts-dialog.ui:78
+msgctxt "shortcut window group"
+msgid "Edit"
+msgstr "Editar"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:31
-msgid ""
-"If true, the obsolete entries will be removed from the file after saving"
-msgstr ""
-"Se verdadeiro, as entradas obsoletas serão removidas do ficheiro depois de "
-"gravadas"
+#: data/ui/shortcuts-dialog.ui:82
+msgctxt "shortcut window"
+msgid "Clear translation"
+msgstr "Limpar tradução"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:37
-msgid "Auto save files"
-msgstr "Gravar ficheiros automaticamente"
+#: data/ui/shortcuts-dialog.ui:88
+msgctxt "shortcut window"
+msgid "Mark/Unmark as fuzzy"
+msgstr "Marcar/desmarcar como aproximado"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:38
-msgid "If true, automatically save files at specified intervals."
-msgstr ""
-"Se verdadeiro, grava ficheiros automaticamente a intervalos especificados."
+#: data/ui/shortcuts-dialog.ui:94
+msgctxt "shortcut window"
+msgid "Copy original text to translation"
+msgstr "Copiar o texto original e colar no campo de tradução"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:44
-msgid "Auto save interval"
-msgstr "Intervalo de gravação automática"
+#: data/ui/shortcuts-dialog.ui:100
+msgctxt "shortcut window"
+msgid "Copy original text to clipboard"
+msgstr "Copiar o texto original para a área de transferência"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:45
-msgid "Interval in minutes at which to automatically save files."
-msgstr ""
-"Intervalo em minutos no qual devem ser gravados automaticamente os ficheiros."
+#: data/ui/shortcuts-dialog.ui:108
+msgctxt "shortcut window group"
+msgid "Navigation"
+msgstr "Navegação"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:51
-msgid "Create backup before saving"
-msgstr "Criar cópia de segurança antes de gravar"
+#: data/ui/shortcuts-dialog.ui:112
+msgctxt "shortcut window"
+msgid "Go to the previous message"
+msgstr "Ir para a mensagem anterior"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:52
-msgid "If true, create a backup copy of a file before saving it."
-msgstr ""
-"Se verdadeiro, cria uma cópia de segurança de um ficheiro antes de gravá-lo."
+#: data/ui/shortcuts-dialog.ui:118
+msgctxt "shortcut window"
+msgid "Go to the next message"
+msgstr "Ir para a próxima mensagem"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:58
-msgid "Use profile values for header"
-msgstr "Utilizar valores do perfil para o cabeçalho"
+#: data/ui/shortcuts-dialog.ui:124
+msgctxt "shortcut window"
+msgid "Go to the previous plural form"
+msgstr "Ir para a forma plural anterior"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:59
-msgid ""
-"If true, overwrite the values in the PO header with those in the active "
-"profile."
-msgstr ""
-"Se verdadeiro, sobrescreve os valores no cabeçalho do PO com os do perfil "
-"ativo."
+#: data/ui/shortcuts-dialog.ui:130
+msgctxt "shortcut window"
+msgid "Go to the next plural form"
+msgstr "Ir para a forma plural seguinte"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:68
-msgid "Highlight syntax in edit fields"
-msgstr "Realçar sintaxe nos campos de edição"
+#: data/ui/shortcuts-dialog.ui:136
+msgctxt "shortcut window"
+msgid "Go to the previous untranslated message"
+msgstr "Ir para a mensagem anterior a traduzir"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:69
-msgid "If true, apply syntax highlighting to strings in edit fields."
-msgstr ""
-"Se verdadeiro, aplica realce de sintaxe às cadeias nos campos de edição."
+#: data/ui/shortcuts-dialog.ui:142
+msgctxt "shortcut window"
+msgid "Go to the next untranslated message"
+msgstr "Ir para a próxima mensagem a traduzir"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:75
-msgid "Make whitespace visible"
-msgstr "Tornar visíveis os espaços em branco"
+#: data/ui/shortcuts-dialog.ui:150
+msgctxt "shortcut window group"
+msgid "Translation Memory"
+msgstr "Memória de tradução"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:76
-msgid "If true, display whitespace in strings as representative symbols."
-msgstr ""
-"Se verdadeiro, mostra o espaço em branco nas cadeias como símbolos "
-"representativos."
+#: data/ui/shortcuts-dialog.ui:154
+msgctxt "shortcut window"
+msgid "Build translation memory"
+msgstr "Construir memória de tradução"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:82
-msgid "Remove fuzzy status when message is changed"
-msgstr "Remover estado aproximado se a mensagem for alterada"
+#: data/ui/shortcuts-dialog.ui:160
+msgctxt "shortcut window"
+msgid "Use 1st...9th suggestion"
+msgstr "Use a 1.ª...9.ª sugestão"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:83
-msgid "If true, remove fuzzy status from translations when they are changed."
-msgstr ""
-"Se verdadeiro, remove o estado “aproximado” das traduções quando são "
-"alteradas."
+#: data/ui/shortcuts-dialog.ui:168
+msgctxt "shortcut window group"
+msgid "Find & Replace"
+msgstr "Procurar e Substituir"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:89
-msgid "Check spelling"
-msgstr "Verificar ortografia"
+#: data/ui/shortcuts-dialog.ui:172
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Procurar"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:90
-msgid "If true, check the spelling of translated messages."
-msgstr "Se verdadeiro, verifica a ortografia das mensagens traduzidas."
+#: data/ui/shortcuts-dialog.ui:178
+msgctxt "shortcut window"
+msgid "Find & Replace"
+msgstr "Procurar e substituir"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:101
-msgid "Message list sort order"
-msgstr "Critério de ordenação da lista de mensagens"
+#: data/ui/shortcuts-dialog.ui:184
+msgctxt "shortcut window"
+msgid "Forward-search"
+msgstr "Busca à frente"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:102
-msgid ""
-"Sort order to use in the message list. Possible values are “status”, “id”, "
-"“original-text” and “translated-text”."
-msgstr ""
-"Critério de ordenação a utilizar na lista de mensagens. Valores possíveis "
-"são “status”, “id”, “original-text” e “translated-text”."
+#: data/ui/shortcuts-dialog.ui:190
+msgctxt "shortcut window"
+msgid "Backward-search"
+msgstr "Busca reversa"
 
-#: data/org.gnome.Gtranslator.gschema.xml.in:109
-msgid "Show ID column"
-msgstr "Mostrar coluna de  ID"
-
-#: data/org.gnome.Gtranslator.gschema.xml.in:110
-msgid "If true, displays a column with the id of the message on the editor."
-msgstr "Se verdadeiro, apresenta uma coluna com o id da mensagem no editor."
-
-#: data/org.gnome.Gtranslator.gschema.xml.in:122
-msgid "Window maximized"
-msgstr "Janela maximizada"
-
-#: data/org.gnome.Gtranslator.gschema.xml.in:123
-msgid "Window maximized state"
-msgstr "Estado da janela maximizada"
-
-#: src/codeview/gtr-viewer.c:100
-msgid "Source Viewer"
-msgstr "Visualizador de fonte"
-
-#: src/codeview/gtr-viewer.c:185 src/gtr-actions-file.c:279
-#: src/gtr-actions-file.c:298 src/gtr-actions-file.c:336
-#: src/gtr-actions-file.c:363 src/gtr-actions-file.c:537
-#: src/gtr-actions-file.c:580 src/gtr-actions-file.c:748 src/gtr-dl-teams.c:164
-#: src/gtr-dl-teams.c:225 src/gtr-dl-teams.c:339 src/gtr-dl-teams.c:427
-#: src/gtr-dl-teams.c:563 src/gtr-dl-teams.c:574 src/gtr-dl-teams.c:585
-#: src/gtr-dl-teams.c:616 src/gtr-dl-teams.c:683 src/gtr-tab.c:347
-#: src/gtr-window.c:158 src/gtr-window.c:336
-msgid "OK"
-msgstr "Aceitar"
-
-#: src/codeview/gtr-viewer.ui:26
-msgid "Source code"
-msgstr "Código fonte"
-
-#: src/gtr-actions-app.c:86
-msgid ""
-"Translation file editing suite for localization of applications and "
-"libraries."
-msgstr ""
-"Conjunto de edição de ficheiros para localização de aplicações e bibliotecas."
+#: data/ui/shortcuts-dialog.ui:196
+msgctxt "shortcut window"
+msgid "Hide find & replace bar"
+msgstr "Ocultar barra de Procurar e Substituir"
 
 #.
 #. * Note to translators: put here your name and email so it will show
 #. * up in the "about" box
 #.
-#: src/gtr-actions-app.c:103
+#: src/gtr-actions-app.c:96
 msgid "translator-credits"
 msgstr ""
 "Duarte Loreto <happyguy_pt@hotmail.com>\n"
@@ -239,44 +978,102 @@ msgstr ""
 "Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Hugo Carvalho <hugokarvalho@hotmail.com>"
 
-#: src/gtr-actions-file.c:204 src/gtr-close-confirmation-dialog.c:338
-msgid "Unsaved Changes"
-msgstr "Alterações não guardadas"
+#: src/gtr-actions-file.c:95
+msgid "Could not update from template"
+msgstr "Não foi possível atualizar a partir do modelo"
 
-#: src/gtr-actions-file.c:208
+#: src/gtr-actions-file.c:98 src/gtr-actions-file.c:169
+#: src/gtr-actions-file.c:449 src/gtr-actions-file.c:471
+#: src/gtr-actions-file.c:510 src/gtr-actions-file.c:536
+#: src/gtr-actions-file.c:719 src/gtr-actions-file.c:762 src/gtr-dl-teams.c:163
+#: src/gtr-dl-teams.c:224 src/gtr-dl-teams.c:343 src/gtr-dl-teams.c:430
+#: src/gtr-dl-teams.c:568 src/gtr-dl-teams.c:579 src/gtr-dl-teams.c:591
+#: src/gtr-dl-teams.c:622 src/gtr-dl-teams.c:633 src/gtr-dl-teams.c:705
+#: src/gtr-tab.c:370 src/gtr-window.c:147 src/gtr-window.c:337
+msgid "OK"
+msgstr "Aceitar"
+
+#: src/gtr-actions-file.c:125
+msgid "msgmerge failed"
+msgstr "Falha no msgmerge"
+
+#: src/gtr-actions-file.c:159
+msgid "Updated from Template"
+msgstr "Atualizado a partir do modelo"
+
+#: src/gtr-actions-file.c:162
+#, c-format
+msgid ""
+"Messages: %d → %d (%+d)\n"
+"Translated: %d → %d (%+d)\n"
+"Fuzzy: %d → %d (%+d)\n"
+"Untranslated: %d → %d (%+d)"
+msgstr ""
+"Mensagens: %d → %d (%+d)\n"
+"Traduzidas: %d → %d (%+d)\n"
+"Aproximadas: %d → %d (%+d)\n"
+"Não traduzidas: %d → %d (%+d)"
+
+#: src/gtr-actions-file.c:220
+msgid "msgmerge not found on PATH. Install gettext (msgmerge) and try again."
+msgstr ""
+"O msgmerge não foi encontrado no PATH. Instale o gettext (msgmerge) e tente "
+"novamente."
+
+#: src/gtr-actions-file.c:246
+msgid "Failed to start msgmerge"
+msgstr "Falha ao iniciar o msgmerge"
+
+#: src/gtr-actions-file.c:262
+msgid "Select Template (.pot)"
+msgstr "Selecionar modelo (.pot)"
+
+#: src/gtr-actions-file.c:277
+msgid "Gettext translation template (*.pot)"
+msgstr "Modelo de tradução Gettext (*.pot)"
+
+#: src/gtr-actions-file.c:305
+msgid "Please save the current file before updating from a template."
+msgstr "Gravar o ficheiro atual antes de atualizar a partir de um modelo."
+
+#: src/gtr-actions-file.c:372 src/gtr-close-confirmation-dialog.c:323
+msgid "Unsaved Changes"
+msgstr "Alterações não gravadas"
+
+#: src/gtr-actions-file.c:377
 #, c-format
 msgid "Do you want to write all the changes done to %s?"
 msgstr "Quer gravar todas as alterações feitas ao %s?"
 
-#: src/gtr-actions-file.c:212
+#: src/gtr-actions-file.c:380
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/gtr-actions-file.c:213
+#: src/gtr-actions-file.c:381
 msgid "Continue Without Saving"
 msgstr "Continuar sem gravar"
 
-#: src/gtr-actions-file.c:214
+#: src/gtr-actions-file.c:381
 msgid "Save and Open"
 msgstr "Gravar e abrir"
 
-#: src/gtr-actions-file.c:236
+#: src/gtr-actions-file.c:403
 msgid "Open file for translation"
 msgstr "Abrir ficheiro para tradução"
 
-#: src/gtr-actions-file.c:278
+#: src/gtr-actions-file.c:447
 msgid "Could not save file"
 msgstr "Não foi possível gravar o ficheiro"
 
-#: src/gtr-actions-file.c:334
+#: src/gtr-actions-file.c:508
 msgid "This file has already been uploaded"
 msgstr "Este ficheiro já foi enviado"
 
-#: src/gtr-actions-file.c:350
+#: src/gtr-actions-file.c:524
 msgid "Couldn't upload the file"
 msgstr "Não foi possível carregar o ficheiro"
 
-#: src/gtr-actions-file.c:353
+#: src/gtr-actions-file.c:527
 #, c-format
 msgid ""
 "%s\n"
@@ -289,45 +1086,39 @@ msgstr ""
 "configurado corretamente no seu perfil ou não possui permissões para enviar "
 "este módulo."
 
-#: src/gtr-actions-file.c:362
+#: src/gtr-actions-file.c:535
 msgid "The file has been uploaded!"
 msgstr "Este ficheiro já foi enviado!"
 
-#: src/gtr-actions-file.c:503
+#: src/gtr-actions-file.c:674
 msgid "Save file as…"
 msgstr "Gravar ficheiro como…"
 
-#: src/gtr-application.c:306
+#: src/gtr-application.c:300
 msgid "Fixed plurals"
 msgstr "Plurais corrigidos"
 
-#: src/gtr-close-confirmation-dialog.c:122 src/gtr-context.c:157
-#: src/gtr-preferences-dialog.c:448 src/gtr-profile-dialog.ui:15
-#: src/gtr-upload-dialog.ui:18
-msgid "_Cancel"
-msgstr "_Cancelar"
-
-#: src/gtr-close-confirmation-dialog.c:123
+#: src/gtr-close-confirmation-dialog.c:122
 msgid "Close _Without Saving"
 msgstr "Fechar _sem gravar"
 
-#: src/gtr-close-confirmation-dialog.c:124 src/gtr-context.c:158
+#: src/gtr-close-confirmation-dialog.c:123 src/gtr-context.c:171
 msgid "_Save"
 msgstr "_Gravar"
 
-#: src/gtr-close-confirmation-dialog.c:295
+#: src/gtr-close-confirmation-dialog.c:279
 #, c-format
 msgid "Save the changes to document “%s” before closing?"
 msgstr "Gravar as alterações ao documento “%s” antes de fechar?"
 
-#: src/gtr-close-confirmation-dialog.c:309
+#: src/gtr-close-confirmation-dialog.c:293
 #, c-format
 msgid "Changes to %d document will be permanently lost."
 msgid_plural "Changes to %d documents will be permanently lost."
 msgstr[0] "As alterações ao documento %d serão permanentemente perdidas."
 msgstr[1] "As alterações aos documentos %d serão permanentemente perdidas."
 
-#: src/gtr-close-confirmation-dialog.c:316
+#: src/gtr-close-confirmation-dialog.c:300
 #, c-format
 msgid "There is %d document with unsaved changes. Save changes before closing?"
 msgid_plural ""
@@ -339,59 +1130,51 @@ msgstr[1] ""
 "Existem %d documentos com alterações por gravar. Gravar alterações antes de "
 "fechar?"
 
-#: src/gtr-context.c:170 src/gtr-context.ui:28
-msgid "Notes"
-msgstr "Notas"
+#: src/gtr-context.c:187
+msgid "Edit Notes"
+msgstr "Editar notas"
 
-#: src/gtr-context.ui:32 src/gtr-preferences-dialog.c:268
-msgid "Edit"
-msgstr "Editar"
+#: src/gtr-context.c:591
+msgid "Open in Browser"
+msgstr "Abrir no navegador"
 
-#: src/gtr-context.ui:62
-msgid "Extracted comments"
-msgstr "Comentários extraídos"
-
-#: src/gtr-context.ui:87
-msgid "Paths"
-msgstr "Caminhos"
-
-#: src/gtr-dl-teams.c:224
+#: src/gtr-dl-teams.c:223
 msgid "Error loading module info"
 msgstr "Erro ao carregar informação do módulo"
 
-#: src/gtr-dl-teams.c:426
+#: src/gtr-dl-teams.c:429
 msgid "Error loading file info"
 msgstr "Erro ao carregar informação do ficheiro"
 
-#: src/gtr-dl-teams.c:444
+#: src/gtr-dl-teams.c:448
 msgid "No file found"
 msgstr "Nenhum ficheiro encontrado"
 
-#: src/gtr-dl-teams.c:453
+#: src/gtr-dl-teams.c:455
 msgid "No module state found."
 msgstr "Nenhum estado de módulo foi encontrado."
 
-#: src/gtr-dl-teams.c:562
+#: src/gtr-dl-teams.c:567
 msgid "Error loading file"
 msgstr "Erro ao carregar o ficheiro"
 
-#: src/gtr-dl-teams.c:572 src/gtr-dl-teams.c:615
+#: src/gtr-dl-teams.c:577 src/gtr-dl-teams.c:621
 msgid "Error creating tmp file"
 msgstr "Erro ao criar um ficheiro temporário"
 
-#: src/gtr-dl-teams.c:584
+#: src/gtr-dl-teams.c:590
 msgid "Error writing stream"
 msgstr "Erro ao gravar fluxo"
 
-#: src/gtr-dl-teams.c:628
+#: src/gtr-dl-teams.c:653
 msgid "The file has been saved in your Downloads folder"
 msgstr "O ficheiro foi gravado na sua pasta de Transferências"
 
-#: src/gtr-dl-teams.c:682
+#: src/gtr-dl-teams.c:704
 msgid "Could not reserve module"
 msgstr "Não foi possível reservar o módulo"
 
-#: src/gtr-dl-teams.c:687
+#: src/gtr-dl-teams.c:709
 #, c-format
 msgid ""
 "%s\n"
@@ -402,292 +1185,54 @@ msgstr ""
 "Talvez o seu token do l10n.gnome.org não tenha sido configurado corretamente "
 "no seu perfil ou não possui permissões para reservar este módulo."
 
-#: src/gtr-dl-teams.c:699
+#: src/gtr-dl-teams.c:721
 msgid "The file has been successfully reserved"
 msgstr "O ficheiro foi reservado com sucesso"
 
-#: src/gtr-dl-teams.ui:11 src/gtr-projects.ui:11 src/gtr-tab.ui:336
-msgid "Preferences"
-msgstr "Preferências"
-
-#: src/gtr-dl-teams.ui:17 src/gtr-projects.ui:21 src/gtr-tab.ui:342
-msgid "Keyboard Shortcuts"
-msgstr "Teclas de atalho"
-
-#: src/gtr-dl-teams.ui:21 src/gtr-projects.ui:29 src/gtr-tab.ui:350
-msgid "About Translation Editor"
-msgstr "Acerca do Editor de Traduções"
-
-#: src/gtr-dl-teams.ui:28 src/gtr-dl-teams.ui:49
-msgid "Load from Damned Lies"
-msgstr "Carregar do Damned Lies"
-
-#: src/gtr-dl-teams.ui:41 src/gtr-projects.ui:49 src/gtr-tab.ui:47
-msgid "Main Menu"
-msgstr "Menu Principal"
-
-#: src/gtr-dl-teams.ui:70 src/gtr-languages-fetcher.ui:5
-msgid "Language"
-msgstr "Idioma"
-
-#: src/gtr-dl-teams.ui:75 src/gtr-header-dialog.ui:149
-msgid "Module"
-msgstr "Módulo"
-
-#: src/gtr-dl-teams.ui:80 src/gtr-header-dialog.ui:161
-msgid "Domain"
-msgstr "Domínio"
-
-#: src/gtr-dl-teams.ui:85 src/gtr-header-dialog.ui:155
-msgid "Branch"
-msgstr "Ramo"
-
-#: src/gtr-dl-teams.ui:93
-msgid "Reserve for translation"
-msgstr "Reservar para tradução"
-
-#: src/gtr-dl-teams.ui:101
-msgid "Info"
-msgstr "Informação"
-
-#: src/gtr-dl-teams.ui:104
-msgid "File"
-msgstr "Ficheiro"
-
-#: src/gtr-dl-teams.ui:112
-msgid "Translation State"
-msgstr "Estado da tradução"
-
-#: src/gtr-dl-teams.ui:120
-msgid "Stats"
-msgstr "Estatísticas"
-
-#: src/gtr-dl-teams.ui:133
-msgid "_Load File"
-msgstr "_Carregar ficheiro"
-
-#: src/gtr-file-dialogs.c:57
+#: src/gtr-file-dialogs.c:59
 msgid "Gettext translation"
 msgstr "Tradução gettext"
 
-#: src/gtr-file-dialogs.c:65
+#: src/gtr-file-dialogs.c:67
 msgid "Gettext translation template"
 msgstr "Modelo de tradução gettext"
 
-#: src/gtr-file-dialogs.c:69
+#: src/gtr-file-dialogs.c:71
 msgid "All files"
 msgstr "Todos os ficheiros"
 
-#: src/gtr-greeter.ui:5 src/gtr-greeter.ui:39
-msgid "Welcome to Translation Editor"
-msgstr "Bem-vindo ao Editor de Traduções"
-
-#: src/gtr-greeter.ui:19
-msgid "_Next"
-msgstr "_Seguinte"
-
-#: src/gtr-greeter.ui:35
-msgid "Welcome"
-msgstr "Bem-vindo"
-
-#: src/gtr-greeter.ui:41
-msgid ""
-"Before start to use the application, a profile should be created, but don't "
-"worry, the app will guide you to do it in a minute."
+#: src/gtr-greeter.c:216 src/gtr-profile-dialog.c:133
+#, c-format
+msgid "GNOME Damned Lies integration token, go to your profile in %s to get it"
 msgstr ""
-"Antes de começar a usar esta aplicação, um perfil deve ser criado, mas não "
-"se preocupe, a aplicação guia-lo-á a fazê-lo num minuto."
+"Token de integração do GNOME Damned Lies; aceda ao seu perfil em %s para o "
+"obter"
 
-#: src/gtr-greeter.ui:53
-msgid "Create Profile"
-msgstr "Criar Perfil"
-
-#: src/gtr-greeter.ui:59
-msgid "Profile"
-msgstr "Perfil"
-
-#: src/gtr-greeter.ui:62 src/gtr-greeter.ui:116 src/gtr-profile-dialog.ui:54
-msgid "Profile name"
-msgstr "Nome do perfil"
-
-#: src/gtr-greeter.ui:63 src/gtr-profile-dialog.ui:55
-msgid "default"
-msgstr "predefinição"
-
-#: src/gtr-greeter.ui:69 src/gtr-greeter.ui:121
-msgid "Translator name"
-msgstr "Nome do tradutor"
-
-#: src/gtr-greeter.ui:75 src/gtr-greeter.ui:126
-msgid "Translator email"
-msgstr "Correio electrónico do tradutor"
-
-#: src/gtr-greeter.ui:81
-msgid "Translation team email"
-msgstr "Correio eletrónico da equipa de tradução"
-
-#: src/gtr-greeter.ui:102 src/gtr-greeter.ui:108
-msgid "Confirmation"
-msgstr "Confirmação"
-
-#: src/gtr-greeter.ui:131
-msgid "Team email"
-msgstr "Correio eletrónico da equipa"
-
-#: src/gtr-greeter.ui:136
-msgid "Language name"
-msgstr "Idioma"
-
-#: src/gtr-greeter.ui:141 src/gtr-languages-fetcher.ui:14
-msgid "Language code"
-msgstr "Código de idioma"
-
-#: src/gtr-greeter.ui:146 src/gtr-languages-fetcher.ui:34
-msgid "Character set"
-msgstr "Conjunto de caracteres"
-
-#: src/gtr-greeter.ui:151 src/gtr-languages-fetcher.ui:54
-msgid "Transfer encoding"
-msgstr "Codificação de transferência"
-
-#: src/gtr-greeter.ui:156
-msgid "Plural form"
-msgstr "Formas plurais"
-
-#: src/gtr-header-dialog.c:371 src/gtr-tab.ui:319
-msgid "Edit Header"
-msgstr "Editar cabeçalho"
-
-#: src/gtr-header-dialog.ui:10
-msgid "Translator"
-msgstr "Tradutor"
-
-#: src/gtr-header-dialog.ui:14 src/gtr-header-dialog.ui:80
-#: src/gtr-header-dialog.ui:140 src/gtr-preferences-dialog.ui:13
-msgid "General"
-msgstr "Geral"
-
-#: src/gtr-header-dialog.ui:17
-msgid "Use my options to complete the following entries"
-msgstr "Usar as minhas opções para completar as seguintes entradas"
-
-#: src/gtr-header-dialog.ui:22
-msgid "Translator’s _name"
-msgstr "_Nome do tradutor"
-
-#: src/gtr-header-dialog.ui:28
-msgid "Translator’s _email"
-msgstr "Corr_eio eletrónico do tradutor"
-
-#: src/gtr-header-dialog.ui:34
-msgid "_Language"
-msgstr "_Idioma"
-
-#: src/gtr-header-dialog.ui:40
-msgid "Language _code"
-msgstr "_Código de idioma"
-
-#: src/gtr-header-dialog.ui:46
-msgid "Language _Team email"
-msgstr "Correio eletrónico da eq_uipa do idioma"
-
-#: src/gtr-header-dialog.ui:52
-msgid "Char_set"
-msgstr "Conjunto de caratere_s"
-
-#: src/gtr-header-dialog.ui:58
-msgid "Enc_oding"
-msgstr "C_odificação"
-
-#: src/gtr-header-dialog.ui:64
-msgid "_Plural forms"
-msgstr "Formas _plurais"
-
-#: src/gtr-header-dialog.ui:76
-msgid "Project"
-msgstr "Projeto"
-
-#: src/gtr-header-dialog.ui:83
-msgid "Project Id _version"
-msgstr "_Versão ID do projeto"
-
-#: src/gtr-header-dialog.ui:89
-msgid "Pot _file creation date"
-msgstr "Data de criação do _ficheiro POT"
-
-#: src/gtr-header-dialog.ui:95
-msgid "Po file _revision date"
-msgstr "Data _revisão do ficheiro PO"
-
-#: src/gtr-header-dialog.ui:101
-msgid "Report message _bugs to"
-msgstr "Reportar mensagens de e_rro a"
-
-#: src/gtr-header-dialog.ui:109
-msgid "Comment"
-msgstr "Comentários"
-
-#: src/gtr-header-dialog.ui:136
-msgid "Damned Lies"
-msgstr "Damned Lies"
-
-#: src/gtr-header-dialog.ui:143
-msgid "Lang"
-msgstr "Idioma"
-
-#: src/gtr-header-dialog.ui:167
-msgid "State"
-msgstr "Estado"
-
-#: src/gtr-lang-combo-row.c:73
+#: src/gtr-lang-combo-row.c:89
 msgid "Languages"
 msgstr "Idiomas"
 
-#: src/gtr-languages-fetcher.ui:11
-msgid "Edit options manually"
-msgstr "Editar opções manualmente"
-
-#: src/gtr-languages-fetcher.ui:21
-msgid "Choose language code"
-msgstr "Escolhe o código de Idioma"
-
-#: src/gtr-languages-fetcher.ui:74
-msgid "Plural forms"
-msgstr "Formas plurais"
-
-#: src/gtr-languages-fetcher.ui:81
-msgid "Choose plural forms"
-msgstr "Escolhe as formas plurais"
-
-#: src/gtr-message-table.ui:35
-msgid "Original Message"
-msgstr "Mensagem original"
-
-#: src/gtr-message-table.ui:43
-msgid "Translated Message"
-msgstr "Mensagem traduzida"
-
-#: src/gtr-po.c:489
+#: src/gtr-po.c:452
 #, c-format
 msgid "The file is empty"
 msgstr "O ficheiro está vazio"
 
-#: src/gtr-po.c:498
+#: src/gtr-po.c:461
 #, c-format
 msgid "Failed opening file “%s”: %s"
 msgstr "Falha ao abrir o ficheiro “%s”: %s"
 
-#: src/gtr-po.c:569
+#: src/gtr-po.c:532
 #, c-format
 msgid "Could not convert from charset “%s” to UTF-8"
 msgstr "Impossível converter conjunto de caracteres de “%s” para UTF-8"
 
-#: src/gtr-po.c:585 src/gtr-po.c:604
+#: src/gtr-po.c:546 src/gtr-po.c:564
 #, c-format
 msgid "Could not store temporary file for encoding conversion"
 msgstr "Impossível armazenar ficheiro temporário para conversão da codificação"
 
-#: src/gtr-po.c:635
+#: src/gtr-po.c:588
 #, c-format
 msgid ""
 "All attempt to convert the file to UTF-8 has failed, use the msgconv or "
@@ -698,17 +1243,17 @@ msgstr ""
 "ferramentas da linha de comandos msgconv ou iconv antes de abrir este "
 "ficheiro com o Editor de Traduções GNOME"
 
-#: src/gtr-po.c:703
+#: src/gtr-po.c:654
 #, c-format
 msgid "Gettext returned a null message domain list."
 msgstr "O gettext devolveu uma mensagem nula de lista de domínios."
 
-#: src/gtr-po.c:750
+#: src/gtr-po.c:703
 #, c-format
 msgid "No messages obtained from parser."
 msgstr "Nenhuma mensagem obtida do processador."
 
-#: src/gtr-po.c:804
+#: src/gtr-po.c:767
 #, c-format
 msgid ""
 "You are saving a file with a .pot extension.\n"
@@ -719,606 +1264,127 @@ msgstr ""
 "Ficheiros pot são gerados pelo processo de compilação.\n"
 "O seu ficheiro deveria provavelmente chamar-se “%s.po”."
 
-#: src/gtr-po.c:832
+#: src/gtr-po.c:797
 #, c-format
 msgid "The file %s is read-only, and can not be overwritten"
 msgstr "O ficheiro %s está apenas para leitura e não pode ser substituído"
 
-#: src/gtr-po.c:851
+#: src/gtr-po.c:816 src/gtr-po.c:1168
 #, c-format
 msgid "There is an error in the PO file: %s"
 msgstr "Há um erro no ficheiro PO: %s"
 
-#: src/gtr-po.c:863
+#: src/gtr-po.c:827
 #, c-format
 msgid "There was an error writing the PO file: %s"
 msgstr "Ocorreu um erro ao gravar o ficheiro PO: %s"
 
-#: src/gtr-preferences-dialog.c:271
+#: src/gtr-preferences-dialog.c:275
 msgid "Delete"
 msgstr "Eliminar"
 
-#: src/gtr-preferences-dialog.c:431
+#: src/gtr-preferences-dialog.c:435
 msgid "Impossible to remove the active profile"
 msgstr "Impossível remover o perfil ativo"
 
-#: src/gtr-preferences-dialog.c:432
+#: src/gtr-preferences-dialog.c:436
 msgid "Another profile should be selected as active before"
 msgstr "Outro perfil deve ser selecionado antes como ativo"
 
-#: src/gtr-preferences-dialog.c:435
+#: src/gtr-preferences-dialog.c:439
 msgid "_Ok"
 msgstr "_Aceitar"
 
-#: src/gtr-preferences-dialog.c:443
+#: src/gtr-preferences-dialog.c:447
 msgid "Are you sure you want to delete this profile?"
 msgstr "Tem a certeza que quer apagar este perfil?"
 
-#: src/gtr-preferences-dialog.c:449
+#: src/gtr-preferences-dialog.c:453
 msgid "_Delete"
 msgstr "_Eliminar"
 
-#: src/gtr-preferences-dialog.ui:9
-msgid "F_iles"
-msgstr "F_icheiros"
-
-#: src/gtr-preferences-dialog.ui:16
-msgid "_Warn if PO file contains fuzzy translations"
-msgstr "_Avisar se o ficheiro PO contiver traduções aproximadas"
-
-#: src/gtr-preferences-dialog.ui:22
-msgid "_Remove obsolete entries on save"
-msgstr "_Remover entradas obsoletas ao gravar"
-
-#: src/gtr-preferences-dialog.ui:30
-msgid "Autosave"
-msgstr "Gravação automática"
-
-#: src/gtr-preferences-dialog.ui:33
-msgid "_Activate auto save"
-msgstr "_Ativar gravação automaticamente"
-
-#: src/gtr-preferences-dialog.ui:34
-msgid "Save the current file automatically"
-msgstr "Gravar automaticamente o ficheiro atual"
-
-#: src/gtr-preferences-dialog.ui:40
-msgid "Autosave _Interval"
-msgstr "_Intervalo de gravação automática"
-
-#: src/gtr-preferences-dialog.ui:41
-msgid "Number of minutes to autosave"
-msgstr "Número de minutos para gravar automaticamente"
-
-#: src/gtr-preferences-dialog.ui:56
-msgid "Create a _backup copy of files before saving"
-msgstr "Criar uma _cópia de segurança dos ficheiros antes de gravar"
-
-#: src/gtr-preferences-dialog.ui:69
-msgid "_Editor"
-msgstr "_Editor"
-
-#: src/gtr-preferences-dialog.ui:73
-msgid "Text Display"
-msgstr "Exibir texto"
-
-#: src/gtr-preferences-dialog.ui:76
-msgid "_Highlight message syntax"
-msgstr "Rea_lçar sintaxe nas mensagens"
-
-#: src/gtr-preferences-dialog.ui:82
-msgid "Make _whitespace visible"
-msgstr "Tornar espaço vazio _visível"
-
-#: src/gtr-preferences-dialog.ui:88
-msgid "_Font"
-msgstr "_Fonte"
-
-#: src/gtr-preferences-dialog.ui:106
-msgid "Contents"
-msgstr "Conteúdo"
-
-#: src/gtr-preferences-dialog.ui:109
-msgid "_Remove fuzzy status if message is changed"
-msgstr "_Remover estado “aproximado” se a mensagem for alterada"
-
-#: src/gtr-preferences-dialog.ui:115
-msgid "Check _spelling"
-msgstr "Verificar _ortografia"
-
-#: src/gtr-preferences-dialog.ui:128
-msgid "_Profiles"
-msgstr "_Perfis"
-
-#: src/gtr-preferences-dialog.ui:132
-msgid "Profiles"
-msgstr "Perfis"
-
-#: src/gtr-preferences-dialog.ui:143
-msgid "_Add Profile"
-msgstr "_Adicionar perfil"
-
-#: src/gtr-profile-dialog.ui:7
-msgid "Translation Editor Profile"
-msgstr "Perfil do Editor de Traduções"
-
-#: src/gtr-profile-dialog.ui:22
-msgid "_OK"
-msgstr "Acei_tar"
-
-# Mostra apenas um campo com: Nome
-#: src/gtr-profile-dialog.ui:49
-msgid "Profile Information"
-msgstr "Informação do Perfil"
-
-#: src/gtr-profile-dialog.ui:63
-msgid "Translator Information"
-msgstr "Informações do Tradutor"
-
-#: src/gtr-profile-dialog.ui:68
-msgid "Translator _name"
-msgstr "_Nome do tradutor"
-
-#: src/gtr-profile-dialog.ui:74
-msgid "Translator _email"
-msgstr "Correio _eletrónico do tradutor"
-
-#: src/gtr-profile-dialog.ui:80
-msgid "Translation _team email"
-msgstr "Correio eletrónico da equipa de tradução"
-
-#: src/gtr-profile-dialog.ui:88
-msgid "Damned Lies Integration"
-msgstr "Integração do Damned Lies"
-
-#: src/gtr-profile-dialog.ui:89
-msgid ""
-"GNOME Damned Lies integration token, go to your profile in https://l10n."
-"gnome.org/ to get it"
-msgstr ""
-"Token de integração do GNOME Damned Lies, para obtê-lo dirija-se a seu "
-"perfil em https://l10n.gnome.org/"
-
-#: src/gtr-profile-dialog.ui:94
-msgid "_Damned Lies auth token"
-msgstr "token auth _Damned Lies"
-
-#: src/gtr-projects.ui:15 src/gtr-tab.ui:315
-msgid "Build Translation Memory"
-msgstr "Construir memória de tradução"
-
-#: src/gtr-projects.ui:25 src/gtr-tab.ui:346
-msgid "Help"
-msgstr "Ajuda"
-
-#: src/gtr-projects.ui:36
-msgid "Select po File"
-msgstr "Selecionar ficheiro PO"
-
-#: src/gtr-projects.ui:57
-msgid "Open Translation File"
-msgstr "Abrir ficheiro de tradução"
-
-#: src/gtr-projects.ui:58
-msgid "Drag and drop .po files here"
-msgstr "Arrastar e largar ficheiros .po para aqui"
-
-#: src/gtr-projects.ui:65
-msgid "_Open…"
-msgstr "A_brir…"
-
-#: src/gtr-projects.ui:76
-msgid "_Load from DL…"
-msgstr "_Carregar do DL…"
-
-#: src/gtr-search-bar.ui:20
-msgid "Search"
-msgstr "Procurar"
-
-#: src/gtr-search-bar.ui:35
-msgid "Previous Result"
-msgstr "Mensagem _anterior"
-
-#: src/gtr-search-bar.ui:41
-msgid "Next Result"
-msgstr "Resultado seguinte"
-
-#: src/gtr-search-bar.ui:58
-msgid "Switch between Search and Search-and-Replace"
-msgstr "Alternar entre “Procurar” e “Procurar e Substituir”"
-
-#: src/gtr-search-bar.ui:64
-msgid "Show or hide search options such as case sensitivity"
-msgstr "Mostrar ou esconder opções de busca como “distinguir capitalização”"
-
-#: src/gtr-search-bar.ui:90
-msgid "Replace"
-msgstr "Substituir"
-
-#: src/gtr-search-bar.ui:96
-msgid "_Replace"
-msgstr "Substitui_R"
-
-#: src/gtr-search-bar.ui:103
-msgid "Replace _All"
-msgstr "Substituir tod_As"
-
-#: src/gtr-search-bar.ui:121
-msgid "Case sensitive"
-msgstr "Distinguir capitalização"
-
-#: src/gtr-search-bar.ui:131
-msgid "Match whole word only"
-msgstr "Comparar apenas palavra inteira"
-
-#: src/gtr-search-bar.ui:141
-msgid "Wrap around"
-msgstr "Ajustar à volta"
-
-#: src/gtr-search-bar.ui:151
-msgid "Original text"
-msgstr "Texto original"
-
-#: src/gtr-search-bar.ui:161
-msgid "Translated text"
-msgstr "Texto traduzido"
-
-#: src/gtr-tab.c:344
+#: src/gtr-tab.c:367
 msgid "There is an error in the message"
 msgstr "Existe um erro na mensagem"
 
-#: src/gtr-tab.c:562 src/gtr-tab.c:705
+#: src/gtr-tab.c:584 src/gtr-tab.c:727
 msgid "fuzzy"
 msgstr "aproximado"
 
-#: src/gtr-tab.c:735
+#: src/gtr-tab.c:757
 #, c-format
 msgid "Plural %d"
 msgstr "Plural %d"
 
-#. Translators: Path to the document opened
-#: src/gtr-tab.c:1288
-msgid "Path:"
-msgstr "Caminho:"
+#: src/gtr-tab.c:1478
+msgid "Copied original to clipboard"
+msgstr "O original foi copiado para a área de transferência"
 
-#: src/gtr-tab.c:1537
-msgid "Copied to clipboard"
-msgstr "Copiado para a área de transferência"
-
-#: src/gtr-tab.c:1976
+#: src/gtr-tab.c:1755
 #, c-format
 msgid "Translated: %0.2f%%"
 msgstr "Traduzida: %0.2f%%"
 
-#: src/gtr-tab.c:1977
+#: src/gtr-tab.c:1756
 #, c-format
 msgid "Translated: %d"
 msgstr "Traduzida: %d"
 
-#: src/gtr-tab.c:1978
+#: src/gtr-tab.c:1757
 #, c-format
 msgid "Untranslated: %d"
 msgstr "Por traduzir: %d"
 
-#: src/gtr-tab.c:1979
+#: src/gtr-tab.c:1758
 #, c-format
 msgid "Fuzzy: %d"
 msgstr "Aproximada: %d"
 
-#: src/gtr-tab.ui:14
-msgid "Previous message without translation"
-msgstr "Mensagem anterior sem tradução"
+#: src/gtr-upload-dialog.c:203
+msgid "Uploading…"
+msgstr "A carregar…"
 
-#: src/gtr-tab.ui:22
-msgid "Next message without translation"
-msgstr "Mensagem seguinte sem tradução"
-
-#: src/gtr-tab.ui:37
-msgid "Toggle Fuzzy State"
-msgstr "Alternar estado aproximado"
-
-#: src/gtr-tab.ui:54
-msgid "Find"
-msgstr "Procurar"
-
-#: src/gtr-tab.ui:62
-msgid "Upload File"
-msgstr "Enviar ficheiro"
-
-#. <property name="ypad">5</property>
-#: src/gtr-tab.ui:126 src/gtr-tab.ui:300
-msgid "_Original Message"
-msgstr "Mensagem _original"
-
-#: src/gtr-tab.ui:190
-msgid "Translate_d Text"
-msgstr "Texto tra_duzido"
-
-#: src/gtr-tab.ui:268
-msgid "Open a New File"
-msgstr "Abrir um novo ficheiro"
-
-#: src/gtr-tab.ui:272
-msgid "Open from Damned Lies"
-msgstr "Carregar do Damned Lies"
-
-#: src/gtr-tab.ui:278
-msgid "Save"
-msgstr "Gravar"
-
-#: src/gtr-tab.ui:282
-msgid "Save As…"
-msgstr "Gravar como…"
-
-#: src/gtr-tab.ui:288
-msgid "So_rt Messages by…"
-msgstr "Ordenar mensagens por…"
-
-#: src/gtr-tab.ui:290
-msgid "_Order of Appearance"
-msgstr "Ordem de apresentação"
-
-#: src/gtr-tab.ui:295
-msgid "_Message Status"
-msgstr "Estado da _mensagem"
-
-#: src/gtr-tab.ui:305
-msgid "_Translated Message"
-msgstr "Mensagem _traduzida"
-
-#: src/gtr-tab.ui:311
-msgid "Show ID Column"
-msgstr "Mostrar Coluna de ID"
-
-#: src/gtr-tab.ui:323
-msgid "Advanced Tools"
-msgstr "Ferramentas avançadas"
-
-#: src/gtr-tab.ui:325
-msgid "Fix plural messages"
-msgstr "Corrigir mensagens plurais"
-
-#: src/gtr-upload-dialog.c:147
-msgid "Uploading..."
-msgstr "A enviar..."
-
-#: src/gtr-upload-dialog.c:153
+#: src/gtr-upload-dialog.c:209
 msgid "Upload"
 msgstr "Enviar"
 
-#: src/gtr-upload-dialog.ui:6
-msgid "Upload to Damned Lies"
-msgstr "Enviar para o Damned Lies"
-
-#: src/gtr-upload-dialog.ui:25
-msgid "_Upload"
-msgstr "Enviar"
-
-#: src/gtr-upload-dialog.ui:51
-msgid "comment:"
-msgstr "comentário:"
-
 #. Translators: this is the title of the window with a modified document
-#: src/gtr-window.c:187
+#: src/gtr-window.c:179
 #, c-format
 msgid "*%s — Translation Editor"
 msgstr "*%s — Editor de Traduções"
 
 #. Translators: this is the title of the window with a document opened
-#: src/gtr-window.c:194
+#: src/gtr-window.c:186
 #, c-format
 msgid "%s — Translation Editor"
 msgstr "%s — Editor de Traduções"
 
-#: src/gtr-window.c:335
+#: src/gtr-window.c:336
 msgid "Could not Save"
 msgstr "Não foi possível gravar"
 
-#: src/gtr-window.c:347
+#: src/gtr-window.c:348
 msgid "File saved"
 msgstr "Ficheiro gravado"
 
-#: src/help-overlay.ui:11
-msgctxt "shortcut window group"
-msgid "General"
-msgstr "Geral"
-
-#: src/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open file"
-msgstr "Abrir ficheiro"
-
-#: src/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Save the current file"
-msgstr "Gravar ficheiro atual"
-
-#: src/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Save the current file as"
-msgstr "Gravar ficheiro atual como"
-
-#: src/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Download from DL"
-msgstr "Carregar do DL"
-
-#: src/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Upload to DL"
-msgstr "Enviar para o DL"
-
-#: src/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Preferências"
-
-#: src/help-overlay.ui:51
-msgctxt "shortcut window"
-msgid "Keyboard Shortcuts"
-msgstr "Teclas de atalho"
-
-#: src/help-overlay.ui:57
-msgctxt "shortcut window"
-msgid "Help"
-msgstr "Ajuda"
-
-#: src/help-overlay.ui:63
-msgctxt "shortcut window"
-msgid "New Window"
-msgstr "Nova janela"
-
-#: src/help-overlay.ui:69
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Sair"
-
-#: src/help-overlay.ui:77
-msgctxt "shortcut window group"
-msgid "Edit"
-msgstr "Editar"
-
-#: src/help-overlay.ui:81
-msgctxt "shortcut window"
-msgid "Clear translation"
-msgstr "Limpar tradução"
-
-#: src/help-overlay.ui:87
-msgctxt "shortcut window"
-msgid "Mark/Unmark as fuzzy"
-msgstr "Marcar/desmarcar como aproximado"
-
-#: src/help-overlay.ui:93
-msgctxt "shortcut window"
-msgid "Copy original text to translation"
-msgstr "Copiar o texto original e colar no campo de tradução"
-
-#: src/help-overlay.ui:99
-msgctxt "shortcut window"
-msgid "Copy original text to clipboard"
-msgstr "Copiar o texto original para a área de transferência"
-
-#: src/help-overlay.ui:107
-msgctxt "shortcut window group"
-msgid "Navigation"
-msgstr "Navegação"
-
-#: src/help-overlay.ui:111
-msgctxt "shortcut window"
-msgid "Go to the previous message"
-msgstr "Ir para a mensagem anterior"
-
-#: src/help-overlay.ui:117
-msgctxt "shortcut window"
-msgid "Go to the next message"
-msgstr "Ir para a próxima mensagem"
-
-#: src/help-overlay.ui:123
-msgctxt "shortcut window"
-msgid "Go to the previous untranslated message"
-msgstr "Ir para a mensagem anterior a traduzir"
-
-#: src/help-overlay.ui:129
-msgctxt "shortcut window"
-msgid "Go to the next untranslated message"
-msgstr "Ir para a próxima mensagem a traduzir"
-
-#: src/help-overlay.ui:137
-msgctxt "shortcut window group"
-msgid "Translation Memory"
-msgstr "Memória de tradução"
-
-#: src/help-overlay.ui:141
-msgctxt "shortcut window"
-msgid "Build translation memory"
-msgstr "Construir memória de tradução"
-
-#: src/help-overlay.ui:147
-msgctxt "shortcut window"
-msgid "Use 1st...9th suggestion"
-msgstr "Use a 1.ª...9.ª sugestão"
-
-#: src/help-overlay.ui:155
-msgctxt "shortcut window group"
-msgid "Find & Replace"
-msgstr "Procurar e Substituir"
-
-#: src/help-overlay.ui:159
-msgctxt "shortcut window"
-msgid "Find"
-msgstr "Procurar"
-
-#: src/help-overlay.ui:165
-msgctxt "shortcut window"
-msgid "Find & Replace"
-msgstr "Procurar e substituir"
-
-#: src/help-overlay.ui:171
-msgctxt "shortcut window"
-msgid "Forward-search"
-msgstr "Busca à frente"
-
-#: src/help-overlay.ui:177
-msgctxt "shortcut window"
-msgid "Backward-search"
-msgstr "Busca reversa"
-
-#: src/help-overlay.ui:183
-msgctxt "shortcut window"
-msgid "Hide find & replace bar"
-msgstr "Ocultar barra de Procurar e Substituir"
-
-#: src/main.c:97
-msgid "— Edit PO files"
-msgstr "- Editar ficheiros PO"
-
-#: src/main.c:101
-#, c-format
-msgid ""
-"%s\n"
-"Run “%s --help” to see a full list of available command line options.\n"
-msgstr ""
-"%s\n"
-"Execute “%s --help” para ver uma lista completa das opções de linha de "
-"comandos.\n"
-
-#: src/translation-memory/gtr-translation-memory-dialog.c:77
+#: src/translation-memory/gtr-translation-memory-dialog.c:80
 msgid "Select PO directory"
 msgstr "Selecione a pasta do PO"
 
-#: src/translation-memory/gtr-translation-memory-dialog.ui:7
-msgid "Translation Editor Memory Manager"
-msgstr "Gestor de Memória do Editor de Traduções"
-
-#: src/translation-memory/gtr-translation-memory-dialog.ui:43
-msgid "Database"
-msgstr "Base de dados"
-
-#: src/translation-memory/gtr-translation-memory-dialog.ui:48
-msgid "Select the directory which contains PO files"
-msgstr "Selecione o diretório que contém ficheiros PO"
-
-#: src/translation-memory/gtr-translation-memory-dialog.ui:60
-msgid "Use only files with this name"
-msgstr "Usar apenas ficheiros com este nome"
-
-#: src/translation-memory/gtr-translation-memory-dialog.ui:79
-msgid "_Add to Database"
-msgstr "_Adicionar à Base de Dados"
-
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:5
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:5
 msgid "PO directory"
 msgstr "Pasta de PO"
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:6
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:6
 msgid "Directory containing PO files to add to the translation memory."
 msgstr "Pasta contendo ficheiros PO para adicionar à memória de tradução."
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:12
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:12
 msgid "Restrict search by filename"
 msgstr "Restringir procura por nome de ficheiro"
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:13
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:13
 msgid ""
 "If true, only include files with a specified filename when searching the "
 "translation memory."
@@ -1326,21 +1392,21 @@ msgstr ""
 "Se verdadeiro, incluir apenas ficheiros com um nome específico ao procurar "
 "na memória de tradução."
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:20
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:20
 msgid "Filename to restrict search to"
 msgstr "Nome do ficheiro a que restringir a procura"
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:21
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:21
 msgid ""
 "Filename to which searching of the translation memory should be restricted."
 msgstr ""
 "Nome do ficheiro ao qual a procura na memória de tradução se deve restringir."
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:28
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:28
 msgid "Maximum number of missing words"
 msgstr "Número máximo de palavras em falta"
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:29
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:29
 msgid ""
 "Maximum number of words that can be missing from a message displayed as a "
 "match by the translation memory."
@@ -1348,17 +1414,57 @@ msgstr ""
 "Número máximo de palavras que podem faltar numa mensagem mostrada como "
 "resultado pela memória de tradução."
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:36
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:36
 msgid "Maximum difference in message length"
 msgstr "Diferença máxima no comprimento da mensagem"
 
-#: src/translation-memory/org.gnome.gtranslator.plugins.translation-memory.gschema.xml.in:37
+#: src/translation-memory/org.gnome.Gtranslator.plugins.translation-memory.gschema.xml.in:37
 msgid ""
 "Maximum difference in length between messages displayed as matches by the "
 "translation memory."
 msgstr ""
 "Diferença máxima em comprimento entre mensagens mostradas como resultados "
 "pela memória de tradução."
+
+#~ msgid "Translate and localize applications and libraries"
+#~ msgstr "Traduzir e localizar aplicações e bibliotecas"
+
+#~ msgid "Source Viewer"
+#~ msgstr "Visualizador de fonte"
+
+#~ msgid "Source code"
+#~ msgstr "Código fonte"
+
+#~ msgid ""
+#~ "Translation file editing suite for localization of applications and "
+#~ "libraries."
+#~ msgstr ""
+#~ "Conjunto de edição de ficheiros para localização de aplicações e "
+#~ "bibliotecas."
+
+#~ msgid "Profile"
+#~ msgstr "Perfil"
+
+#~ msgid "Path:"
+#~ msgstr "Caminho:"
+
+#~ msgid "Copied to clipboard"
+#~ msgstr "Copiado para a área de transferência"
+
+#~ msgid "comment:"
+#~ msgstr "comentário:"
+
+#~ msgid "— Edit PO files"
+#~ msgstr "- Editar ficheiros PO"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Run “%s --help” to see a full list of available command line options.\n"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Execute “%s --help” para ver uma lista completa das opções de linha de "
+#~ "comandos.\n"
 
 #~ msgid "Open a new .po file or drag & drop here"
 #~ msgstr "Abre um novo ficheiro .PO ou arrasta e larga aqui"
@@ -1368,9 +1474,6 @@ msgstr ""
 
 #~ msgid "Gtranslator"
 #~ msgstr "Gtranslator"
-
-#~ msgid "Daniel García Moreno"
-#~ msgstr "Daniel García Moreno"
 
 #~ msgid "Side panel switcher style"
 #~ msgstr "Estilo do seletor do painel lateral"
@@ -1558,9 +1661,6 @@ msgstr ""
 #~ msgid "Language _code:"
 #~ msgstr "_Código de idioma:"
 
-#~ msgid "Translator and Language"
-#~ msgstr "Tradutor e Idioma"
-
 #~ msgid "DL Team:"
 #~ msgstr "Equipa DL:"
 
@@ -1578,9 +1678,6 @@ msgstr ""
 
 #~ msgid "Build translation memory"
 #~ msgstr "Construir memória de tradução"
-
-#~ msgid "Edit header"
-#~ msgstr "Editar cabeçalho"
 
 #~ msgid "Open a new file (<Ctrl>o)"
 #~ msgstr "Abrir um novo ficheiro (<Ctrl>o)"
@@ -2270,9 +2367,6 @@ msgstr ""
 
 #~ msgid "Close all open files"
 #~ msgstr "Fechar todos os ficheiros abertos"
-
-#~ msgid "_Previous Document"
-#~ msgstr "Documento _Anterior"
 
 #~ msgid "Activate previous document"
 #~ msgstr "Activar documento anterior"
